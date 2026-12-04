@@ -1,6 +1,6 @@
 {
  "_doc": "Per-survey ingestion state. entries/coords/images: done|partial|todo. Update on every ingest.",
- "updated": "2026-12-04 weekly catch-up (2026-10-23 to 12-04, 42 days): 55 hits, 14 papers ingested / 39 excluded (+42 records, +6 systems). Ingested Rodriguez UX Tau A (+2), Ishibashi CQ Tau warped ring (+1), Jiang AB Aur 0.88 mm (+1), Xu HL Tau Band 4 polarization (+3), Milsom HD 139614 multi-epoch (+3), Bonduelle HR 4796A ZIMPOL/IRDIS (+6), Antoniucci CQ Tau SHARK (+5), Mesa DR Tau (+3), Li MUSE census HD 34282 CC1 (+1), Currie AB Aur b Pa-beta (+2), Steimle ISPY-SPHERE (+8, 4 new systems), Meshkat Altair (+3, new system), Bajaj Upper Sco proplyds (+3, 1 new system), Pirola GQ Lup B (+1). Atlas 985 systems / 4783 records / 873 papers, 0 errors / 0 warnings. Three further papers (HD 179218 CO maps, 51 Eri b 2021 epoch, Taurus SMA survey) in progress.",
+ "updated": "2026-12-04 weekly catch-up (2026-10-23 to 12-04, 42 days): 55 hits, 17 papers ingested / 38 excluded (+55 records, +9 systems). Batch 1 (14 papers, +42): UX Tau A, CQ Tau warped ring + SHARK companion, AB Aur 0.88 mm + CHARIS Pa-beta, HL Tau Band 4 polarization, HD 139614 epochs, HR 4796A ZIMPOL/IRDIS, DR Tau, HD 34282 CC1, ISPY-SPHERE (+4 systems), Altair (+1), Upper Sco proplyds (+1), GQ Lup B. Batch 2 (3 papers, +13): HD 179218 CO isotopologue maps (+9), 51 Eri b 2021 K1 epoch (+1), Taurus-Auriga SMA detections (+3, +3 systems). Atlas 988 systems / 4796 records / 876 papers, 0 errors / 0 warnings.",
  "surveys": {
   "DSHARP": {
    "entries": "done",

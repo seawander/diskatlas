@@ -1,0 +1,43 @@
+{
+ "id": "2mass-j04355949+2238291",
+ "name": "J0435+2238",
+ "alt_names": [
+  "2MASS J04355949+2238291"
+ ],
+ "simbad": "2MASS J04355949+2238291",
+ "ra_deg": 68.998,
+ "dec_deg": 22.6413,
+ "dist_pc": null,
+ "sptype": "M1",
+ "region": "Taurus",
+ "categories": [
+  "protoplanetary"
+ ],
+ "notes": "Class I YSO; SMA 1.3 mm detection 2.1 mJy (3.5 sigma) in the Lovell et al. 2026 survey; distance not given in the paper",
+ "images": [
+  {
+   "image_id": "2mass-j04355949+2238291_sma-13mm",
+   "file": "images/2mass-j04355949+2238291/2mass-j04355949+2238291_sma-13mm.png",
+   "type": "disk_mm",
+   "facility": "SMA",
+   "instrument": "SMA",
+   "wavelength_um": 1300,
+   "wavelength_label": "1.3 mm continuum; compact class I dust detection (3.5 sigma)",
+   "technique": "interferometry",
+   "content": "continuum",
+   "epoch": "2021-2025",
+   "credit": "Lovell et al. 2026, Fig. 4 (crop)",
+   "paper": {
+    "first_author": "Lovell",
+    "year": 2026,
+    "title": "Rapid Protoplanetary Disk Evolution and Debris Disk Formation in Taurus-Auriga",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.21884",
+    "bibcode": "2026arXiv261121884L"
+   },
+   "note": "SMA 225 GHz continuum: faint compact source just off the phase centre, 2.09 +/- 0.63 mJy (3.5 sigma); M1 class I YSO 2MASS J04355949+2238291 in Taurus; marginal but statistically significant detection."
+  }
+ ],
+ "planets": [],
+ "last_updated": "2026-12-04"
+}

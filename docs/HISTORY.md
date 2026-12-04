@@ -1493,3 +1493,18 @@ papers, and re-analyses with no new sky-image panels (full per-paper reasons in
 `data/paper_finder_state.json`).
 
 Atlas: 985 systems / 4783 image records / 873 papers, 0 errors / 0 warnings.
+
+**Follow-up batch (3 papers, +13 records, +3 systems)**
+
+- **2611.04030** Weichmann et al. — ALMA Band 3 (3 mm) continuum + ¹³CO/C¹⁸O/C¹⁷O J=1–0 moment-0
+  and NOEMA 1.3 mm continuum + ¹³CO/C¹⁸O/C¹⁷O/¹³C¹⁸O J=2–1 moment-0 maps of HD 179218 (= MWC 614)
+  (+9; the ¹³C¹⁸O map is an imaged non-detection and is labelled as such).
+- **2611.25120** Balmer et al. — SPHERE/IRDIS K1 2021-10-28 SNR map showing the 5σ re-detection of
+  51 Eri b (+1; new epoch, the overlaid dates in the panel are GRAVITY pointings). The JWST F444W
+  panel was not re-ingested (duplicate of 2503.13608).
+- **2611.21884** Lovell et al. — SMA 1.3 mm Taurus-Auriga survey: the dedicated detection panels
+  (+3): IRAS 04278+2253, 2MASS J04355949+2238291 and the class II secondary HD 31305 B; new systems
+  `iras-04278-2253`, `2mass-j04355949+2238291`, `hd-31305`. The ~50 class III non-detection panels
+  were excluded (stars without circumstellar dust).
+
+Final atlas after the catch-up: **988 systems / 4796 image records / 876 papers**, 0 errors / 0 warnings.
