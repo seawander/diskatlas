@@ -212,10 +212,79 @@
     "bibcode": "2022A&A...658A..63M"
    },
    "epoch": "2019-11-28"
+  },
+  {
+   "image_id": "dr-tau_sharknir-pabeta2026",
+   "file": "images/dr-tau/dr-tau_sharknir-pabeta2026.png",
+   "type": "disk_scattered",
+   "facility": "LBT",
+   "instrument": "SHARK-NIR",
+   "wavelength_um": 1.282,
+   "wavelength_label": "Pa-beta 1.282 um (NB_PaB, 0.023 um); compact structures S1/S2 (reflected light)",
+   "technique": "ADI",
+   "content": "line",
+   "survey": null,
+   "epoch": "2025-11-01",
+   "credit": "Mesa et al. 2026, Fig. 1 (Pa-beta panel, crop)",
+   "paper": {
+    "first_author": "Mesa",
+    "year": 2026,
+    "title": "Hints of planet formation in progress around DR Tau from observations with LBT SHARK-NIR and SHARK-VIS",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.27643",
+    "bibcode": "2026arXiv261127643M"
+   },
+   "note": "SHARK-NIR narrow-band Pa-beta PCA-ADI (5 components) image. Two compact structures are detected: S1 at 304 +/- 10 mas (PA 8.6 +/- 1.5 deg, S/N ~6, contrast (1.17 +/- 0.25)e-4) and S2 at 384 +/- 7 mas (PA 54.2 +/- 0.7 deg, S/N > 8, contrast (7.49 +/- 2.65)e-5). No localised Pa-beta accretion excess is confirmed; the fluxes are consistent with stellar light reflected by dust, and no planet is claimed."
+  },
+  {
+   "image_id": "dr-tau_sharknir-h2026",
+   "file": "images/dr-tau/dr-tau_sharknir-h2026.png",
+   "type": "disk_scattered",
+   "facility": "LBT",
+   "instrument": "SHARK-NIR",
+   "wavelength_um": 1.65,
+   "wavelength_label": "BB-H 1.6 um (0.218 um); compact structures S1/S2 (reflected light)",
+   "technique": "ADI",
+   "content": "continuum",
+   "survey": null,
+   "epoch": "2025-11-02",
+   "credit": "Mesa et al. 2026, Fig. 1 (BB-H panel, crop)",
+   "paper": {
+    "first_author": "Mesa",
+    "year": 2026,
+    "title": "Hints of planet formation in progress around DR Tau from observations with LBT SHARK-NIR and SHARK-VIS",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.27643",
+    "bibcode": "2026arXiv261127643M"
+   },
+   "note": "Broad-band H image from the second (better-seeing) night, PCA-ADI with 5 components. S1 (304 mas, PA 8.6 deg) reaches S/N > 13 and S2 (384 mas, PA 54.2 deg) S/N ~10.6, with contrasts (1.42 +/- 0.09)e-4 and (4.75 +/- 1.90)e-5. The same compact structures are seen in all bands; the paper attributes them to reflected starlight at the locations of the SPHERE-detected disk features, not to a confirmed planet."
+  },
+  {
+   "image_id": "dr-tau_sharkvis-ha2026",
+   "file": "images/dr-tau/dr-tau_sharkvis-ha2026.png",
+   "type": "disk_scattered",
+   "facility": "LBT",
+   "instrument": "SHARK-VIS",
+   "wavelength_um": 0.656,
+   "wavelength_label": "H-alpha 656.3 nm (1 nm); compact structures S1/S2 and disk",
+   "technique": "ADI",
+   "content": "line",
+   "survey": null,
+   "epoch": "2025-11-02",
+   "credit": "Mesa et al. 2026, Fig. 1 (H-alpha panel, crop)",
+   "paper": {
+    "first_author": "Mesa",
+    "year": 2026,
+    "title": "Hints of planet formation in progress around DR Tau from observations with LBT SHARK-NIR and SHARK-VIS",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.27643",
+    "bibcode": "2026arXiv261127643M"
+   },
+   "note": "SHARK-VIS H-alpha (1 nm) image with the dual-band prismatron, no coronagraph. Both compact structures are recovered: S1 at 272 +/- 15 mas (PA 9.3 +/- 1.5 deg, S/N 7.13, contrast 7.90e-5) and S2 at 362 +/- 8 mas (PA 55.9 +/- 0.7 deg, S/N 7.96, contrast 4.63e-5). Subtraction of the adjacent continuum channel yields no residual compact structure, so there is no evidence for localised H-alpha accretion emission from a planet."
   }
  ],
  "notes": null,
- "last_updated": "2026-09-15",
+ "last_updated": "2026-12-04",
  "plx_mas": 5.1823,
  "mags": {
   "U": 12.03,

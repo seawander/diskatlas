@@ -13,7 +13,22 @@
  "categories": [
   "protoplanetary"
  ],
- "planets": [],
+ "planets": [
+  {
+   "name": "CC1",
+   "status": "candidate",
+   "method": "imaging",
+   "note": "H-alpha point-source candidate CC1 at 227 mas (~70 au), SNR 5.3, in VLT/MUSE, 2019",
+   "paper": {
+    "first_author": "Li",
+    "year": 2026,
+    "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H-alpha Census",
+    "journal": "arXiv e-prints",
+    "arxiv": "2612.00183",
+    "bibcode": "2026arXiv261200183L"
+   }
+  }
+ ],
  "images": [
   {
    "type": "disk_mm",
@@ -346,10 +361,33 @@
     "bibcode": "2023A&A...669A.145C"
    },
    "epoch": "2016-11-07"
+  },
+  {
+   "image_id": "hd-34282_muse-cc1",
+   "file": "images/hd-34282/hd-34282_muse-cc1.png",
+   "type": "planet",
+   "facility": "VLT-MUSE",
+   "instrument": "MUSE",
+   "wavelength_um": 0.656,
+   "wavelength_label": "H-alpha 6562.75 A (three-channel stack); candidate CC1 (SNR 5.3, 227 mas, ~70 au)",
+   "technique": "high-contrast imaging",
+   "content": "line",
+   "survey": null,
+   "epoch": "2019-11-13",
+   "credit": "Li et al. 2026, Fig. 3a (MUSE H-alpha SNR map, crop)",
+   "paper": {
+    "first_author": "Li",
+    "year": 2026,
+    "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H-alpha Census",
+    "journal": "ApJL (accepted)",
+    "arxiv": "2612.00183",
+    "bibcode": "2026arXiv261200183L"
+   },
+   "note": "MUSE H-alpha starlight-subtracted SNR map (three channels centred on 6561.50, 6562.75 and 6564.00 A; 2019 Nov 13, 80 s x 24, FWHM 67 mas). The new companion candidate CC1 is detected at 227 +/- 25 mas (70.2 +/- 7.7 au), PA 122 +/- 6 deg, peak SNR 5.3, and shows a distinct line-like H-alpha excess. Archival VLT/SPHERE H23 and NACO L' images show a brightness enhancement at the same position. Candidate only, not confirmed; the panel is an SNR map rather than a flux-calibrated image."
   }
  ],
  "notes": null,
- "last_updated": "2026-09-14",
+ "last_updated": "2026-12-04",
  "plx_mas": 3.2403,
  "mags": {
   "U": 10.19,

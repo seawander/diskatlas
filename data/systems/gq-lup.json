@@ -487,10 +487,32 @@
    "file": "images/gq-lup/gq-lup_miri-mrs2c.png",
    "epoch": "2023-08-13",
    "content": "continuum"
+  },
+  {
+   "image_id": "gq-lup_alma2026-b7-b",
+   "file": "images/gq-lup/gq-lup_alma2026-b7-b.png",
+   "type": "planet",
+   "facility": "ALMA",
+   "instrument": "Band 7",
+   "wavelength_um": 890,
+   "wavelength_label": "890 um continuum (Band 7, robust=2); GQ Lup B point source",
+   "technique": "interferometry",
+   "content": "continuum",
+   "epoch": "2024-2025",
+   "credit": "Pirola et al. 2026, Fig. 2 (right, crop)",
+   "paper": {
+    "first_author": "Pirola",
+    "year": 2026,
+    "title": "ALMA detection of continuum emission from GQ Lup B",
+    "journal": "A&A (accepted)",
+    "arxiv": "2611.12504",
+    "bibcode": "2026arXiv261112504P"
+   },
+   "note": "5.8 sigma detection of 0.89 mm continuum at GQ Lup B (peak 54.5+/-9.4 uJy/beam, robust=2, beam ~0.13x0.11 arcsec), interpreted as thermal emission from a dusty circumplanetary disk. Unresolved (radius <2.3 au). Red X is the GRAVITY position (2023-03-08); the white contour is the SPHERE scattered-light contour. Separation ~0.70 arcsec (~110 au) from GQ Lup A, whose disk is outside this zoom."
   }
  ],
  "notes": null,
- "last_updated": "2026-10-01",
+ "last_updated": "2026-12-04",
  "plx_mas": 6.4893,
  "mags": {
   "U": 12.19,

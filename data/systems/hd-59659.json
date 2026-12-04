@@ -1,0 +1,60 @@
+{
+ "id": "hd-59659",
+ "name": "HD 59659",
+ "alt_names": [
+  "2MASS J07283006-4908589",
+  "CD-48 2972 A"
+ ],
+ "simbad": "HD 59659",
+ "ra_deg": 112.12525,
+ "dec_deg": -49.149692,
+ "dist_pc": 87.36,
+ "sptype": "F7V",
+ "region": "Argus",
+ "categories": [
+  "protoplanetary"
+ ],
+ "notes": "New system (ISPY-SPHERE). Ingested record is a 4.2 sigma companion candidate of unresolved nature.",
+ "images": [
+  {
+   "image_id": "hd-59659_ispy-sphere-4s-candidate",
+   "file": "images/hd-59659/hd-59659_ispy-sphere-4s-candidate.png",
+   "type": "planet",
+   "facility": "VLT-SPHERE",
+   "instrument": "IRDIS",
+   "wavelength_um": 1.587,
+   "wavelength_label": "IRDIS H2/H3 (1.587/1.667 um); 4S companion candidate",
+   "technique": "ADI",
+   "survey": "ISPY",
+   "content": "continuum",
+   "epoch": "2023-03-30",
+   "credit": "Steimle et al. 2026, Fig. 3 (right, crop)",
+   "paper": {
+    "first_author": "Steimle",
+    "year": 2026,
+    "title": "ISPY: NaCo Imaging Survey for Planets around Young stars - SPHERE follow-up observations reveal scattered-light disks, stellar binaries, and candidate exoplanets",
+    "journal": "A&A (accepted)",
+    "arxiv": "2611.35279",
+    "bibcode": "2026arXiv261135279S"
+   },
+   "note": "Companion candidate (unconfirmed): point-like feature at rho=120.96+/-0.20 mas, PA=202.11+/-0.14 deg in the 4S residuals, S/N=6.0 (4.2 sigma), contrast 10.22 mag (~10 MJup if bound). PCA does not separate it from speckles and orbital fits are implausible; the paper leaves its nature inconclusive (could be a self-subtraction artifact)."
+  }
+ ],
+ "planets": [
+  {
+   "name": "b",
+   "status": "candidate",
+   "method": "imaging",
+   "note": "4.2 sigma point-source candidate at wide separation in VLT/SPHERE IRDIS H, 2023; nature unresolved",
+   "paper": {
+    "first_author": "Steimle",
+    "year": 2026,
+    "title": "ISPY: NaCo Imaging Survey for Planets around young stars - SPHERE follow-up observations reveal scattered-light disks, stellar binaries, and candidate exoplanets",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.35279",
+    "bibcode": "2026arXiv261135279S"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04"
+}

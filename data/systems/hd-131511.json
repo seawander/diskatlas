@@ -1,0 +1,61 @@
+{
+ "id": "hd-131511",
+ "name": "HD 131511",
+ "alt_names": [
+  "DE Boo",
+  "HIP 72687",
+  "2MASS J14532376+1909100"
+ ],
+ "simbad": "HD 131511",
+ "ra_deg": 223.349,
+ "dec_deg": 19.152797,
+ "dist_pc": 11.37,
+ "sptype": "K0V",
+ "region": "Isolated",
+ "categories": [
+  "debris"
+ ],
+ "notes": "New system (ISPY-SPHERE). Companion B should be a confirmed imaging entry in planets[]; debris disk at 100+/-70 au (not detected in the IRDIS FOV).",
+ "images": [
+  {
+   "image_id": "hd-131511_ispy-sphere-h2-b",
+   "file": "images/hd-131511/hd-131511_ispy-sphere-h2-b.png",
+   "type": "planet",
+   "facility": "VLT-SPHERE",
+   "instrument": "IRDIS",
+   "wavelength_um": 1.587,
+   "wavelength_label": "IRDIS H2/H3 (1.587/1.667 um); companion HD 131511 B",
+   "technique": "ADI",
+   "survey": "ISPY",
+   "content": "continuum",
+   "epoch": "2023-03-30",
+   "credit": "Steimle et al. 2026, Fig. 2 (center, crop)",
+   "paper": {
+    "first_author": "Steimle",
+    "year": 2026,
+    "title": "ISPY: NaCo Imaging Survey for Planets around Young stars - SPHERE follow-up observations reveal scattered-light disks, stellar binaries, and candidate exoplanets",
+    "journal": "A&A (accepted)",
+    "arxiv": "2611.35279",
+    "bibcode": "2026arXiv261135279S"
+   },
+   "note": "First resolved image of the spectroscopic-binary secondary HD 131511 B: rho=62.88+/-0.10 mas at PA=67.58+/-0.12 deg (0.715 au), contrast 2.2422+/-0.0030 mag. Forward modelling with an HD 377 PSF gives an M1.5-M2 V dwarf of 0.47-0.50 Msun. The debris disk is not detected within the IRDIS field (~70 au)."
+  }
+ ],
+ "planets": [
+  {
+   "name": "B",
+   "status": "confirmed",
+   "method": "imaging",
+   "note": "0.45 Msun secondary resolved at 62.9 mas (0.72 au) with VLT/SPHERE, 2023",
+   "paper": {
+    "first_author": "Steimle",
+    "year": 2026,
+    "title": "ISPY: NaCo Imaging Survey for Planets around young stars - SPHERE follow-up observations reveal scattered-light disks, stellar binaries, and candidate exoplanets",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.35279",
+    "bibcode": "2026arXiv261135279S"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04"
+}

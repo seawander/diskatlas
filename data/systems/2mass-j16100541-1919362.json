@@ -1,0 +1,45 @@
+{
+ "id": "2mass-j16100541-1919362",
+ "name": "J1610-1919",
+ "alt_names": [
+  "2MASS J16100541-1919362",
+  "DENIS J161005.4-191936"
+ ],
+ "simbad": "2MASS J16100541-1919362",
+ "ra_deg": 242.522565,
+ "dec_deg": -19.32674,
+ "dist_pc": 142.0,
+ "sptype": "M7",
+ "region": "Upper Scorpius (nu Sco)",
+ "categories": [
+  "protoplanetary"
+ ],
+ "notes": "M7 brown-dwarf disk (0.06 Msun) showing a molecular-proplyd H2 front; JWST/MIRI program 3886 (Grant).",
+ "images": [
+  {
+   "image_id": "2mass-j16100541-1919362_h2-rgb",
+   "file": "images/2mass-j16100541-1919362/2mass-j16100541-1919362_h2-rgb.png",
+   "type": "disk_mm",
+   "facility": "JWST",
+   "instrument": "MIRI MRS",
+   "wavelength_um": 13.35,
+   "wavelength_label": "H2 S(1) 17.04 um (red) + S(3) 9.67 um (green); proplyd dissociation front",
+   "technique": "other",
+   "survey": null,
+   "content": "line",
+   "epoch": "2024-07-17",
+   "credit": "Bajaj et al. 2026, Fig. 4 (J1610-1919, crop)",
+   "paper": {
+    "first_author": "Bajaj",
+    "year": 2026,
+    "title": "Discovery of Externally Irradiated 'Molecular Proplyds' in the Low-FUV Upper Scorpius star-forming region",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.38181",
+    "bibcode": "2026arXiv261138181B"
+   },
+   "note": "RGB composite (S(1) red, S(3) green) of the H2 maps of the M7 brown-dwarf disk J1610-1919: a flat, close dissociation front at ~90 au, pointing toward omega Sco. S(5) is not detected (only adds noise). FUV field 33 G0; H2 wind mass-loss rate 0.4e-9 Msun/yr. New system."
+  }
+ ],
+ "planets": [],
+ "last_updated": "2026-12-04"
+}

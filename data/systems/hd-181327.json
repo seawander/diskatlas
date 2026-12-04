@@ -433,10 +433,33 @@
    "file": "images/hd-181327/hd-181327_jwst-nircam-f444w.png",
    "epoch": "2023-10-11",
    "content": "continuum"
+  },
+  {
+   "image_id": "hd-181327_ispy-sphere-bbh",
+   "file": "images/hd-181327/hd-181327_ispy-sphere-bbh.png",
+   "type": "disk_scattered",
+   "facility": "VLT-SPHERE",
+   "instrument": "IRDIS",
+   "wavelength_um": 1.625,
+   "wavelength_label": "IRDIS BB_H (1.625 um); debris ring",
+   "technique": "ADI",
+   "survey": "ISPY",
+   "content": "continuum",
+   "epoch": "2023-10-04",
+   "credit": "Steimle et al. 2026, Fig. 1 (right, crop)",
+   "paper": {
+    "first_author": "Steimle",
+    "year": 2026,
+    "title": "ISPY: NaCo Imaging Survey for Planets around Young stars - SPHERE follow-up observations reveal scattered-light disks, stellar binaries, and candidate exoplanets",
+    "journal": "A&A (accepted)",
+    "arxiv": "2611.35279",
+    "bibcode": "2026arXiv261135279S"
+   },
+   "note": "Broad-band H detection of the HD 181327 debris ring (1 arcsec ~ 48 au); geometry consistent with a radius of 84 au and inclination 30 deg, no clear asymmetry. ADI self-subtraction produces the radial spokes. A point source 4.908 arcsec west of the star is a background star (CPM)."
   }
  ],
  "notes": null,
- "last_updated": "2026-09-11",
+ "last_updated": "2026-12-04",
  "plx_mas": 20.9306,
  "mags": {
   "B": 7.5,

@@ -104,10 +104,33 @@
    },
    "epoch": "2013-11-16",
    "note": "Aperture-masking (SAM) image reconstruction of the SAM dataset, bottom panel of Fig. 10; the surrounding panels in that figure are parametric best-fit model images and are not ingested."
+  },
+  {
+   "image_id": "mwc-614_ispy-sphere-h2",
+   "file": "images/mwc-614/mwc-614_ispy-sphere-h2.png",
+   "type": "disk_scattered",
+   "facility": "VLT-SPHERE",
+   "instrument": "IRDIS",
+   "wavelength_um": 1.587,
+   "wavelength_label": "IRDIS H2/H3 (1.587/1.667 um); edge-on protoplanetary disk",
+   "technique": "ADI",
+   "survey": "ISPY",
+   "content": "continuum",
+   "epoch": "2023-10-04",
+   "credit": "Steimle et al. 2026, Fig. 1 (center, crop)",
+   "paper": {
+    "first_author": "Steimle",
+    "year": 2026,
+    "title": "ISPY: NaCo Imaging Survey for Planets around Young stars - SPHERE follow-up observations reveal scattered-light disks, stellar binaries, and candidate exoplanets",
+    "journal": "A&A (accepted)",
+    "arxiv": "2611.35279",
+    "bibcode": "2026arXiv261135279S"
+   },
+   "note": "Detection of the nearly edge-on protoplanetary disk of HD 179218 (MWC 614) north and south of the coronagraphic mask (200 mas ~ 52 au); consistent with the SPHERE/ZIMPOL polarized-light detection of Kluska et al. 2018. Several point sources in the field were shown to be background objects by a CPM test."
   }
  ],
  "notes": null,
- "last_updated": "2026-09-15",
+ "last_updated": "2026-12-04",
  "plx_mas": 3.8448,
  "mags": {
   "U": 7.55,

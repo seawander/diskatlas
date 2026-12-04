@@ -1169,10 +1169,142 @@
     "title": "On the Morphology and Chemical Composition of the HR 4796A Debris Disk"
    },
    "epoch": "2013-04-09"
+  },
+  {
+   "image_id": "hr-4796a_zimpol2020-r-ti",
+   "file": "images/hr-4796a/hr-4796a_zimpol2020-r-ti.png",
+   "type": "disk_scattered",
+   "facility": "VLT-SPHERE",
+   "instrument": "ZIMPOL",
+   "wavelength_um": 0.63,
+   "wavelength_label": "R' band 0.626 um total intensity (PCA-ADI, 4 PCs)",
+   "technique": "ADI",
+   "content": "continuum",
+   "epoch": "2020-02-23",
+   "credit": "Bonduelle et al. 2026, Fig. 1 (crop: ZIMPOL R', total intensity)",
+   "paper": {
+    "first_author": "Bonduelle",
+    "year": 2026,
+    "title": "The dust in Sauron's eye - Observational and experimental results on the debris disk around HR 4796",
+    "journal": "A&A 714, A497",
+    "arxiv": "2609.28166",
+    "bibcode": "2026A&A...714A.497B"
+   },
+   "note": "New 2020 ZIMPOL R'-band dataset (no coronagraph, saturated PSF, PCA-ADI with 4 components). The atlas's only other ZIMPOL record is the 2016 Milli et al. 2019 dataset at 600-900 nm; this is a different epoch and a distinct (total-intensity) image product published as a sky-image panel, shown in mJy/arcsec^2 with a 1 arcsec scale bar."
+  },
+  {
+   "image_id": "hr-4796a_zimpol2020-r-pi",
+   "file": "images/hr-4796a/hr-4796a_zimpol2020-r-pi.png",
+   "type": "disk_scattered",
+   "facility": "VLT-SPHERE",
+   "instrument": "ZIMPOL",
+   "wavelength_um": 0.63,
+   "wavelength_label": "R' band 0.626 um Qphi (polarized intensity, PDI)",
+   "technique": "PDI",
+   "content": "continuum",
+   "epoch": "2020-02-23",
+   "credit": "Bonduelle et al. 2026, Fig. 1 (crop: ZIMPOL R', Qphi)",
+   "paper": {
+    "first_author": "Bonduelle",
+    "year": 2026,
+    "title": "The dust in Sauron's eye - Observational and experimental results on the debris disk around HR 4796",
+    "journal": "A&A 714, A497",
+    "arxiv": "2609.28166",
+    "bibcode": "2026A&A...714A.497B"
+   },
+   "note": "Polarized-intensity counterpart of the same 2020 R' dataset (HC-DC reduction, beamshift-corrected). Tangential (positive Qphi) ring; no equivalent R'-band Qphi sky image of HR 4796A existed in the atlas, and the epoch differs from the 2016 ZIMPOL data."
+  },
+  {
+   "image_id": "hr-4796a_zimpol2020-i-ti",
+   "file": "images/hr-4796a/hr-4796a_zimpol2020-i-ti.png",
+   "type": "disk_scattered",
+   "facility": "VLT-SPHERE",
+   "instrument": "ZIMPOL",
+   "wavelength_um": 0.79,
+   "wavelength_label": "I' band 0.790 um total intensity (PCA-ADI, 4 PCs)",
+   "technique": "ADI",
+   "content": "continuum",
+   "epoch": "2020-03-19",
+   "credit": "Bonduelle et al. 2026, Fig. 1 (crop: ZIMPOL I', total intensity)",
+   "paper": {
+    "first_author": "Bonduelle",
+    "year": 2026,
+    "title": "The dust in Sauron's eye - Observational and experimental results on the debris disk around HR 4796",
+    "journal": "A&A 714, A497",
+    "arxiv": "2609.28166",
+    "bibcode": "2026A&A...714A.497B"
+   },
+   "note": "New ZIMPOL I'-band (0.79 um) total-intensity image, 2020 March 19. I' is a filter the atlas has never held for HR 4796A in any instrument, so this adds both a new epoch and a new wavelength; the ring ansae dominate, the 0.5 arcsec inner region is lost to speckle residuals and ADI self-subtraction."
+  },
+  {
+   "image_id": "hr-4796a_zimpol2020-i-pi",
+   "file": "images/hr-4796a/hr-4796a_zimpol2020-i-pi.png",
+   "type": "disk_scattered",
+   "facility": "VLT-SPHERE",
+   "instrument": "ZIMPOL",
+   "wavelength_um": 0.79,
+   "wavelength_label": "I' band 0.790 um Qphi (polarized intensity, PDI)",
+   "technique": "PDI",
+   "content": "continuum",
+   "epoch": "2020-03-19",
+   "credit": "Bonduelle et al. 2026, Fig. 1 (crop: ZIMPOL I', Qphi)",
+   "paper": {
+    "first_author": "Bonduelle",
+    "year": 2026,
+    "title": "The dust in Sauron's eye - Observational and experimental results on the debris disk around HR 4796",
+    "journal": "A&A 714, A497",
+    "arxiv": "2609.28166",
+    "bibcode": "2026A&A...714A.497B"
+   },
+   "note": "I'-band Qphi of the same 2020 March 19 dataset: the Qphi ring is traced from ansa to ansa with the strongest signal on the NE ansa. New wavelength and epoch for the atlas; it underpins the degree-of-polarization measurement at 0.79 um reported in the paper."
+  },
+  {
+   "image_id": "hr-4796a_irdis2021-j-ti",
+   "file": "images/hr-4796a/hr-4796a_irdis2021-j-ti.png",
+   "type": "disk_scattered",
+   "facility": "VLT-SPHERE",
+   "instrument": "IRDIS",
+   "wavelength_um": 1.25,
+   "wavelength_label": "BB_J 1.245 um total intensity (PCA-ADI, 2 PCs)",
+   "technique": "ADI",
+   "content": "continuum",
+   "epoch": "2021-04-07",
+   "credit": "Bonduelle et al. 2026, Fig. 1 (crop: IRDIS J, total intensity)",
+   "paper": {
+    "first_author": "Bonduelle",
+    "year": 2026,
+    "title": "The dust in Sauron's eye - Observational and experimental results on the debris disk around HR 4796",
+    "journal": "A&A 714, A497",
+    "arxiv": "2609.28166",
+    "bibcode": "2026A&A...714A.497B"
+   },
+   "note": "IRDIS BB_J coronagraphic total-intensity image (2021 April 7, N_ALC_YJH_S 92 mas mask), PCA-ADI with 2 components. The atlas already has an IRDIS H-band frame from 2021-04-08 (Engler et al. 2025, hr-4796a_sphere-debris-2025) but no IRDIS J-band frame and no J-band total intensity at all, so this is not a duplicate of the Engler record."
+  },
+  {
+   "image_id": "hr-4796a_irdis2021-j-pi",
+   "file": "images/hr-4796a/hr-4796a_irdis2021-j-pi.png",
+   "type": "disk_scattered",
+   "facility": "VLT-SPHERE",
+   "instrument": "IRDIS",
+   "wavelength_um": 1.25,
+   "wavelength_label": "BB_J 1.245 um Qphi (IRDAP PDI)",
+   "technique": "PDI",
+   "content": "continuum",
+   "epoch": "2021-04-07",
+   "credit": "Bonduelle et al. 2026, Fig. 1 (crop: IRDIS J, Qphi)",
+   "paper": {
+    "first_author": "Bonduelle",
+    "year": 2026,
+    "title": "The dust in Sauron's eye - Observational and experimental results on the debris disk around HR 4796",
+    "journal": "A&A 714, A497",
+    "arxiv": "2609.28166",
+    "bibcode": "2026A&A...714A.497B"
+   },
+   "note": "IRDAP-reduced Qphi at BB_J (1.245 um), the highest-S/N of the three new datasets (S/N ~15 in the ansae). New filter for the atlas at this epoch and a distinct polarimetric product from the H-band Engler et al. 2025 frame."
   }
  ],
  "notes": null,
- "last_updated": "2026-09-15",
+ "last_updated": "2026-12-04",
  "plx_mas": 14.13,
  "mags": {
   "B": 5.786,

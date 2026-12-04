@@ -167,10 +167,76 @@
    },
    "epoch": "2016-05-13",
    "note": "HD 139614 1.3 mm ALMA continuum (project 2015.1.01600.S); epoch from ALMA archive obscore t_min (paper lists only project IDs)."
+  },
+  {
+   "image_id": "hd-139614_gpi2017-j",
+   "file": "images/hd-139614/hd-139614_gpi2017-j.png",
+   "type": "disk_scattered",
+   "facility": "Gemini-GPI",
+   "instrument": "IFS pol",
+   "wavelength_um": 1.24,
+   "wavelength_label": "J band 1.24 um Qphi, epoch 2017; deprojected, R^2-scaled, normalized",
+   "technique": "PDI",
+   "content": "continuum",
+   "epoch": "2017-04-06",
+   "credit": "Milsom et al. 2026, Fig. 1 (crop: GPI 2017 J)",
+   "paper": {
+    "first_author": "Milsom",
+    "year": 2026,
+    "title": "Shadows cast by precessing annuli as evidence for an inclined planet in HD 139614",
+    "journal": "MNRAS",
+    "arxiv": "2610.06332",
+    "bibcode": "2026arXiv261006332M"
+   },
+   "note": "GPI J-band PDI epoch of 2017 April 6, deprojected to face-on and R^2-scaled (28 frames, 58.2 s each). The atlas previously held only the 2019-05-13 GPI J Qphi frame (Rich et al. 2022 gallery crop) for this instrument/band, so this is a genuinely new epoch in the 2016-2019 monitoring sequence used to show the rotating inner-ring shadow."
+  },
+  {
+   "image_id": "hd-139614_gpi2018-h",
+   "file": "images/hd-139614/hd-139614_gpi2018-h.png",
+   "type": "disk_scattered",
+   "facility": "Gemini-GPI",
+   "instrument": "IFS pol",
+   "wavelength_um": 1.65,
+   "wavelength_label": "H band 1.65 um Qphi, epoch 2018; deprojected, R^2-scaled, normalized",
+   "technique": "PDI",
+   "content": "continuum",
+   "epoch": "2018-06-08",
+   "credit": "Milsom et al. 2026, Fig. 1 (crop: GPI 2018 H)",
+   "paper": {
+    "first_author": "Milsom",
+    "year": 2026,
+    "title": "Shadows cast by precessing annuli as evidence for an inclined planet in HD 139614",
+    "journal": "MNRAS",
+    "arxiv": "2610.06332",
+    "bibcode": "2026arXiv261006332M"
+   },
+   "note": "First GPI H-band polarimetric image of HD 139614 in the atlas (the existing GPI record is J band only, 2019 epoch). Taken 2018 June 8 (28 frames, 58.2 s); the 2018 epoch is the one in which the inner ring is dimmest between PA 125-300 deg, the key evidence for a moving shadow."
+  },
+  {
+   "image_id": "hd-139614_sphere2018-j",
+   "file": "images/hd-139614/hd-139614_sphere2018-j.png",
+   "type": "disk_scattered",
+   "facility": "VLT-SPHERE",
+   "instrument": "IRDIS DPI",
+   "wavelength_um": 1.25,
+   "wavelength_label": "J band 1.25 um Qphi, epoch 2018; deprojected, R^2-scaled, normalized",
+   "technique": "PDI",
+   "content": "continuum",
+   "epoch": "2018-06-21",
+   "credit": "Milsom et al. 2026, Fig. 1 (crop: SPHERE 2018 J)",
+   "paper": {
+    "first_author": "Milsom",
+    "year": 2026,
+    "title": "Shadows cast by precessing annuli as evidence for an inclined planet in HD 139614",
+    "journal": "MNRAS",
+    "arxiv": "2610.06332",
+    "bibcode": "2026arXiv261006332M"
+   },
+   "note": "New SPHERE/IRDIS J-band PDI epoch (2018 June 21, 32 frames, 64 s): the atlas previously held only the 2016 J and 2017 H SPHERE epochs from Muro-Arena et al. 2020, plus ALMA data. This completes the three SPHERE epochs and provides the second 2018 dataset (with GPI H) that shows the azimuthal brightness redistribution of the 13-21 au ring within <11 months."
   }
  ],
  "notes": null,
- "last_updated": "2026-09-12",
+ "last_updated": "2026-12-04",
  "plx_mas": 7.484,
  "mags": {
   "B": 8.47,

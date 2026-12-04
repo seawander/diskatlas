@@ -1,0 +1,62 @@
+{
+ "id": "hd-169022",
+ "name": "eps Sgr",
+ "alt_names": [
+  "HD 169022",
+  "Kaus Australis",
+  "HIP 90185",
+  "HR 6879"
+ ],
+ "simbad": "eps Sgr",
+ "ra_deg": 276.042958,
+ "dec_deg": -34.384614,
+ "dist_pc": 43.9,
+ "sptype": "B9IV",
+ "region": "Isolated",
+ "categories": [
+  "debris"
+ ],
+ "notes": "New system (ISPY-SPHERE). Please create under this id (or rename consistently to eps-sgr); record/image ids use hd-169022. Companion B should be a confirmed imaging entry in planets[].",
+ "images": [
+  {
+   "image_id": "hd-169022_ispy-sphere-h2-b",
+   "file": "images/hd-169022/hd-169022_ispy-sphere-h2-b.png",
+   "type": "planet",
+   "facility": "VLT-SPHERE",
+   "instrument": "IRDIS",
+   "wavelength_um": 1.587,
+   "wavelength_label": "IRDIS H2/H3 (1.587/1.667 um); companion eps Sgr B",
+   "technique": "ADI",
+   "survey": "ISPY",
+   "content": "continuum",
+   "epoch": "2023-03-30",
+   "credit": "Steimle et al. 2026, Fig. 2 (right, crop)",
+   "paper": {
+    "first_author": "Steimle",
+    "year": 2026,
+    "title": "ISPY: NaCo Imaging Survey for Planets around Young stars - SPHERE follow-up observations reveal scattered-light disks, stellar binaries, and candidate exoplanets",
+    "journal": "A&A (accepted)",
+    "arxiv": "2611.35279",
+    "bibcode": "2026arXiv261135279S"
+   },
+   "note": "Resolved image of the secondary eps Sgr B at rho=2.9555+/-0.0059 arcsec, PA=139.54+/-0.14 deg east of north. Comparison with ISPY-NaCo gives Delta rho=+83+/-14 mas and Delta PA=-0.95+/-0.32 deg (6.2 sigma orbital motion). No scattered light from the 120 au debris disk is detected."
+  }
+ ],
+ "planets": [
+  {
+   "name": "B",
+   "status": "confirmed",
+   "method": "imaging",
+   "note": "Companion at 2.956 arcsec (PA 139.5 deg) with significant orbital motion since 1993; resolved with VLT/SPHERE, 2023",
+   "paper": {
+    "first_author": "Steimle",
+    "year": 2026,
+    "title": "ISPY: NaCo Imaging Survey for Planets around young stars - SPHERE follow-up observations reveal scattered-light disks, stellar binaries, and candidate exoplanets",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.35279",
+    "bibcode": "2026arXiv261135279S"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04"
+}

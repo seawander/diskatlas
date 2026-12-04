@@ -1034,10 +1034,78 @@
     "bibcode": "2024Natur.633...58S"
    },
    "epoch": "2022"
+  },
+  {
+   "image_id": "ab-aur_alma088-jiang26",
+   "file": "images/ab-aur/ab-aur_alma088-jiang26.png",
+   "type": "disk_mm",
+   "facility": "ALMA",
+   "instrument": "Band 7",
+   "wavelength_um": 880,
+   "wavelength_label": "0.88 mm continuum (30 mas; CPD search at the proposed protoplanet locations)",
+   "technique": "interferometry",
+   "content": "continuum",
+   "epoch": "2023",
+   "credit": "Jiang et al. 2026, Fig. 1 (bottom panel, crop)",
+   "paper": {
+    "first_author": "Jiang",
+    "year": 2026,
+    "title": "Searching for Circumplanetary Dust in the Cavity of the AB Aurigae Disk with ALMA",
+    "journal": "ApJL 1012, L5",
+    "arxiv": "2610.37792",
+    "bibcode": "2026ApJ.1012L...5J"
+   },
+   "note": "ALMA Band 7 0.88 mm continuum (robust=1.0; synthesized beam 0.032\" x 0.019\", ~30 mas) showing the asymmetric dust ring peaking at ~0.9\" (~140 au) and unresolved emission at the stellar position. Open circles mark point-like candidate sources and triangles dynamically inferred perturbers (after Speedie et al. 2024); no point source is detected at AB Aur b or any other proposed protoplanet, with a 3-sigma upper limit of 60 uJy/beam (local rms 20 uJy/beam). Cyan contours trace the HST/WFC3 H-alpha detection of AB Aur b (Bowler et al. 2025). This is a much higher-resolution 0.88 mm image than the existing Stapper et al. 2022 Band 7 record. Project 2022.1.01360.S; UT 2023-08-16, 2023-08-21 and 2023-09-11."
+  },
+  {
+   "image_id": "ab-aur_charis-pabeta2024",
+   "file": "images/ab-aur/ab-aur_charis-pabeta2024.png",
+   "type": "planet",
+   "facility": "Subaru-SCExAO",
+   "instrument": "CHARIS",
+   "wavelength_um": 1.284,
+   "wavelength_label": "Pa-beta 1.284 um (CHARIS channel 4); re-detection of disputed AB Aur b",
+   "technique": "RDI",
+   "content": "line",
+   "survey": null,
+   "epoch": "2020-10-02",
+   "credit": "Currie 2024, Fig. 1 (SCExAO/CHARIS Pa-beta panel, crop)",
+   "paper": {
+    "first_author": "Currie",
+    "year": 2024,
+    "title": "Direct Imaging Detection of the Protoplanet AB Aur b at Wavelengths Covering Pa-beta",
+    "journal": "RNAAS 8, 146",
+    "arxiv": "2406.00107",
+    "bibcode": "2024RNAAS...8..146C"
+   },
+   "note": "Re-detection/validation of the disputed protoplanet AB Aur b in SCExAO/CHARIS channel 4 (1.284 um, dlambda ~0.04 um) using full-frame A-LOCI plus PCRDI. AB Aur b is detected as an extended source at ~0.6\" (PA ~184 deg) with Delta(Pa-beta) ~9.53 mag and conservative S/N ~10-12 (~30 for the true residual-noise floor), and the disk is resolved down to the 0.13\" coronagraph edge. This is a re-detection of AB Aur b, whose atlas planet status is 'disputed'."
+  },
+  {
+   "image_id": "ab-aur_nirc2-pabeta2024",
+   "file": "images/ab-aur/ab-aur_nirc2-pabeta2024.png",
+   "type": "planet",
+   "facility": "Keck",
+   "instrument": "NIRC2",
+   "wavelength_um": 1.29,
+   "wavelength_label": "Pa-beta 1.29 um (narrow band); non-detection at the AB Aur b position",
+   "technique": "ADI",
+   "content": "line",
+   "survey": null,
+   "epoch": "2022-09-17",
+   "credit": "Currie 2024, Fig. 1 (reprocessed Keck/NIRC2 Pa-beta panel, crop)",
+   "paper": {
+    "first_author": "Currie",
+    "year": 2024,
+    "title": "Direct Imaging Detection of the Protoplanet AB Aur b at Wavelengths Covering Pa-beta",
+    "journal": "RNAAS 8, 146",
+    "arxiv": "2406.00107",
+    "bibcode": "2024RNAAS...8..146C"
+   },
+   "note": "Reprocessed Keck/NIRC2 narrow-band Pa-beta image (1.29 um, 50 ADI frames, 16.7 min) of the Biddle et al. 2024 data. No >=5-sigma point source is detected; only a ~2-2.5-sigma extended signal remains near the expected AB Aur b position [E,N] ~ [-0.04\",-0.60\"]. This panel documents the disputed status of AB Aur b: a re-detection in SCExAO/CHARIS Pa-beta but not in ground-layer-AO NIRC2 Pa-beta."
   }
  ],
  "notes": null,
- "last_updated": "2026-09-15",
+ "last_updated": "2026-12-04",
  "plx_mas": 6.4127,
  "mags": {
   "U": 7.2,

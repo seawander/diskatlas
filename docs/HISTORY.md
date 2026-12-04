@@ -1452,3 +1452,44 @@ is archival SPHERE already in the atlas), 2610.21957 (review), 2610.22048 (polar
 2610.18134 (AGB star EP Aqr), 2610.12632 (neural-operator models), 2610.03974 (photosphere models).
 
 Atlas: 979 systems / 4741 image records / 859 papers, 0 errors / 0 warnings.
+
+## 2026-12-04 — Weekly catch-up digest (42 days: 55 hits, 14 ingested / 39 excluded)
+
+`fresh_papers.py --days 42` over 643+ astro-ph.EP/SR submissions (2026-10-23 → 12-04).
+**+42 records, +6 systems** in this batch (three more papers still in progress at commit time).
+
+**Ingested**
+- **2612.02320** Rodríguez et al. — ALMA Band 6 at 70 mas of UX Tau A: compact continuum source
+  inside the cavity (S/N 6.2) + 36 au ring, and the 12CO J=2-1 first-moment field (+2).
+- **2610.35548** Ishibashi et al. — ALMA 1.3 mm PRIISM real-part reconstruction of the CQ Tau
+  warped dust ring (+1; flagged as a distinct reconstruction from the existing CLEAN records).
+- **2610.37792** Jiang et al. — ALMA Band 7 0.88 mm, 30 mas CPD search in the AB Aur cavity (+1;
+  60 µJy 3σ upper limit at the proposed protoplanet locations).
+- **2611.34613** Xu et al. — ALMA Band 4 2.1 mm Stokes I, debiased polarized intensity and
+  polarization-vector map of HL Tau (+3; first 2.1 mm coverage in the atlas).
+- **2610.06332** Milsom et al. — GPI 2017 J, GPI 2018 H and SPHERE 2018 J scattered light of
+  HD 139614 (+3; earlier same-dataset epochs already held).
+- **2609.28166** Bonduelle et al. — new ZIMPOL R′/I′ and IRDIS BB_J total-intensity + Qφ panels
+  of the HR 4796A debris ring (+6).
+- **2611.41389** Antoniucci et al. — LBT SHARK-VIS Hα/continuum and SHARK-NIR H images of CQ Tau
+  (+3) and zooms of the 27 mas candidate stellar companion (+2).
+- **2611.27643** Mesa et al. — SHARK-NIR Paβ/H and SHARK-VIS Hα images of DR Tau (+3).
+- **2612.00183** Li et al. — MUSE Hα census: the new HD 34282 candidate CC1 (S/N 5.3, 227 mas)
+  (+1); the 60-panel gallery and limit curves rejected.
+- **2406.00107** Currie — SCExAO/CHARIS Paβ re-detection of the disputed AB Aur b plus the
+  reprocessed Keck/NIRC2 non-detection (+2).
+- **2611.35279** Steimle et al. — ISPY SPHERE follow-up (+8): HD 121617 ring+candidate, MWC 614
+  edge-on disk, HD 181327 ring, HD 101412 B+C, HD 131511 B, ε Sgr B, HD 59659 4S candidate and
+  the refuted HD 1461 4S candidate; new systems hd-1461, hd-59659, hd-131511, hd-169022.
+- **2611.13132** Meshkat et al. — JWST/NIRCam F444W/F200W MASK430R imaging of Altair (+3, imaged
+  non-detections; all candidate point sources are background stars). New system `altair`.
+- **2611.38181** Bajaj et al. — MIRI/IFU H₂ morphology of three externally photoevaporating
+  Upper Sco disks (+3; J1558-2310, J1606-1841, J1610-1919; new system for J1610-1919).
+- **2611.12504** Pirola et al. — ALMA Band 7 0.89 mm 5.8σ detection of the disk around GQ Lup B (+1).
+
+**Excluded** — 39 papers, dominated by Mira/AGB/post-AGB and symbiotic circumstellar studies,
+outburst monitoring, X-ray/spectroscopic campaigns, orbit/astrometry papers, model/proposal/review
+papers, and re-analyses with no new sky-image panels (full per-paper reasons in
+`data/paper_finder_state.json`).
+
+Atlas: 985 systems / 4783 image records / 873 papers, 0 errors / 0 warnings.

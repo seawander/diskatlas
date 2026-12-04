@@ -319,10 +319,76 @@
     "bibcode": "2026arXiv261022456G"
    },
    "note": "e-MERLIN PEBBLeS 6.8 GHz (4.4 cm) continuum image of HL Tau, sensitivity-weighted (beam 204x78 mas, rms 5.5 uJy/beam); black contours at 3, 5, 7 sigma; the white outline is the disc fitted in the uv-plane. Colour scale in uJy/beam (trimmed); flux density is dominated by the compact disc. Epoch year from the survey campaign (no per-target date in the paper)."
+  },
+  {
+   "image_id": "hl-tau_alma-band4-cont",
+   "file": "images/hl-tau/hl-tau_alma-band4-cont.png",
+   "type": "disk_mm",
+   "facility": "ALMA",
+   "instrument": "Band 4",
+   "wavelength_um": 2100,
+   "wavelength_label": "2.1 mm (Band 4) continuum, Stokes I, robust = -0.5 (0.08 arcsec beam); gap ellipses D14-D108 overlaid",
+   "technique": "interferometry",
+   "content": "continuum",
+   "epoch": "2021-2023",
+   "credit": "Xu et al. 2026, Fig. 2a (crop)",
+   "paper": {
+    "first_author": "Xu",
+    "year": 2026,
+    "title": "Discovery of Trailing Spiral Dust Alignment in the Dust Polarization of HL Tau at lambda = 2.1 mm",
+    "journal": "ApJ (accepted)",
+    "arxiv": "2611.34613",
+    "bibcode": "2026arXiv261134613X"
+   },
+   "note": "New ALMA Band 4 (2.1 mm) polarization campaign of HL Tau; panel (a) of the Stokes I figure is the high-resolution (robust = -0.5, 0.08 x 0.07 arcsec) total-intensity image with the ring/gap ellipses labelled. This is the first 2.1 mm continuum image in the atlas: existing records stop at 0.87 mm (Band 7) / 1.0 mm / 1.3 mm (Band 6) / 2.9 mm (Band 3) plus cm-wave data, so it fills the 2.1 mm gap between Band 3 and Band 6. Epoch is the three combined tracks (2021 Jul C6, 2023 Oct C4, 2023 Dec C8), project codes 2019.1.00134.S and 2023.1.00515.S."
+  },
+  {
+   "image_id": "hl-tau_alma-band4-pi",
+   "file": "images/hl-tau/hl-tau_alma-band4-pi.png",
+   "type": "disk_mm",
+   "facility": "ALMA",
+   "instrument": "Band 4",
+   "wavelength_um": 2100,
+   "wavelength_label": "2.1 mm (Band 4) polarized intensity (debiased P), robust = -0.5 (0.08 arcsec)",
+   "technique": "interferometry",
+   "content": "continuum",
+   "epoch": "2021-2023",
+   "credit": "Xu et al. 2026, Fig. 3b (crop)",
+   "paper": {
+    "first_author": "Xu",
+    "year": 2026,
+    "title": "Discovery of Trailing Spiral Dust Alignment in the Dust Polarization of HL Tau at lambda = 2.1 mm",
+    "journal": "ApJ (accepted)",
+    "arxiv": "2611.34613",
+    "bibcode": "2026arXiv261134613X"
+   },
+   "note": "Debiased linearly polarized intensity at 2.1 mm, pixels masked where Stokes I or P is below 2 sigma; polarized emission is concentrated on the major axis and peaks along the D34-D53 bright belt. First millimeter-wavelength polarization sky image of HL Tau in the atlas (the only other HL Tau polarization product is this paper's vector map); complements the scattering-dominated Band 7 polarization literature already cited for this source."
+  },
+  {
+   "image_id": "hl-tau_alma-band4-polvectors",
+   "file": "images/hl-tau/hl-tau_alma-band4-polvectors.png",
+   "type": "disk_mm",
+   "facility": "ALMA",
+   "instrument": "Band 4",
+   "wavelength_um": 2100,
+   "wavelength_label": "2.1 mm (Band 4) polarization vector map over Stokes I, robust = -0.5; vectors scaled to p (2 per cent bar)",
+   "technique": "interferometry",
+   "content": "continuum",
+   "epoch": "2021-2023",
+   "credit": "Xu et al. 2026, Fig. 1a (crop)",
+   "paper": {
+    "first_author": "Xu",
+    "year": 2026,
+    "title": "Discovery of Trailing Spiral Dust Alignment in the Dust Polarization of HL Tau at lambda = 2.1 mm",
+    "journal": "ApJ (accepted)",
+    "arxiv": "2611.34613",
+    "bibcode": "2026arXiv261134613X"
+   },
+   "note": "Headline result of the paper: polarization position angles drawn over the 2.1 mm Stokes I image at 0.08 arcsec resolution. The vectors form a coherent spiral offset by 4.1 deg from purely azimuthal (trailing with respect to the counterclockwise disk rotation), interpreted as birdie-like aerodynamic grain alignment near pressure bumps. This is the sole 2.1 mm polarization-angle sky image for HL Tau; the robust = 0.5 twin panel is the same product at lower resolution and was not duplicated."
   }
  ],
  "notes": "The first iconic ALMA ring system (ALMA Partnership+2015).",
- "last_updated": "2026-10-23",
+ "last_updated": "2026-12-04",
  "mags": {
   "B": 15.89,
   "V": 14.49,

@@ -1,0 +1,106 @@
+{
+ "id": "altair",
+ "name": "Altair",
+ "alt_names": [
+  "alf Aql",
+  "HD 187642",
+  "HIP 97649",
+  "HR 7557"
+ ],
+ "simbad": "alf Aql",
+ "ra_deg": 297.695833,
+ "dec_deg": 8.868322,
+ "dist_pc": 5.13,
+ "sptype": "A7V",
+ "region": "Isolated",
+ "categories": [],
+ "notes": "Requested system_id 'altair'. Planet-typed non-detection records require a non-empty planets[] for validate.py; suggested stub: {'name':'b','status':'refuted','method':'imaging','note':'Eleven candidate point sources shown to be background stars (F200W-F444W colours, no common proper motion); no companion to Altair detected.','paper':{...Meshkat 2026...}}.",
+ "images": [
+  {
+   "image_id": "altair_jwst-nircam-f444w",
+   "file": "images/altair/altair_jwst-nircam-f444w.png",
+   "type": "planet",
+   "facility": "JWST",
+   "instrument": "NIRCam",
+   "wavelength_um": 4.44,
+   "wavelength_label": "F444W 4.44 um; ADI+RDI 5 KL coronagraphic residuals (Epoch 1)",
+   "technique": "ADI",
+   "survey": null,
+   "content": "continuum",
+   "epoch": "2024-10-11",
+   "credit": "Meshkat et al. 2026, Fig. 1 (Epoch 1 F444W, crop)",
+   "paper": {
+    "first_author": "Meshkat",
+    "year": 2026,
+    "title": "Searching for Planets around Altair with JWST/NIRcam",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.13132",
+    "bibcode": "2026arXiv261113132M"
+   },
+   "note": "Imaged non-detection: no companion to Altair. The PSF-subtracted F444W field reaches contrast 2e-6 at 1 arcsec (5.1 au), 1.5e-7 at 2 arcsec and a few 1e-8 beyond 4 arcsec (sub-Jupiter beyond 5 au, ~0.7 Saturn mass beyond 10 au). All point sources are background stars; negative lobes are ADI artifacts. Treated as a scattered-light/near-IR image of the system: no companion is confirmed."
+  },
+  {
+   "image_id": "altair_jwst-nircam-f200w",
+   "file": "images/altair/altair_jwst-nircam-f200w.png",
+   "type": "planet",
+   "facility": "JWST",
+   "instrument": "NIRCam",
+   "wavelength_um": 2.0,
+   "wavelength_label": "F200W 2.0 um; ADI+RDI 5 KL coronagraphic residuals (Epoch 1, southern half)",
+   "technique": "ADI",
+   "survey": null,
+   "content": "continuum",
+   "epoch": "2024-10-11",
+   "credit": "Meshkat et al. 2026, Fig. 1 (Epoch 1 F200W, crop)",
+   "paper": {
+    "first_author": "Meshkat",
+    "year": 2026,
+    "title": "Searching for Planets around Altair with JWST/NIRcam",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.13132",
+    "bibcode": "2026arXiv261113132M"
+   },
+   "note": "Imaged non-detection: the M430R mask covers only the southern half of the sky in F200W, so the usable field is the small central rectangle; it is used with F444W to reject background stars by colour. No companion detected. Treated as a scattered-light/near-IR image of the system: no companion is confirmed."
+  },
+  {
+   "image_id": "altair_jwst-nircam-f444w-candidates",
+   "file": "images/altair/altair_jwst-nircam-f444w-candidates.png",
+   "type": "planet",
+   "facility": "JWST",
+   "instrument": "NIRCam",
+   "wavelength_um": 4.44,
+   "wavelength_label": "F444W 4.44 um; Epoch 1 residuals with 11 candidate point sources",
+   "technique": "ADI",
+   "survey": null,
+   "content": "continuum",
+   "epoch": "2024-10-11",
+   "credit": "Meshkat et al. 2026, Fig. 4 (crop)",
+   "paper": {
+    "first_author": "Meshkat",
+    "year": 2026,
+    "title": "Searching for Planets around Altair with JWST/NIRcam",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.13132",
+    "bibcode": "2026arXiv261113132M"
+   },
+   "note": "Candidate point sources 1-11 circled in the Epoch 1 F444W residuals. All are refuted as companions: the second epoch ~7 months later shows no common proper motion with Altair (the bright star 1 moves ~700 mas) and their F200W-F444W colours are consistent with background stars. Object 1 is the bright background star south of Altair; 2-11 are listed in the appendix. Treated as a scattered-light/near-IR image of the system: no companion is confirmed."
+  }
+ ],
+ "planets": [
+  {
+   "name": "candidates",
+   "status": "refuted",
+   "method": "imaging",
+   "note": "Eleven candidate point sources in JWST/NIRCam F200W+F444W MASK430R imaging (2024-10-11) shown to be background stars by colours and lack of common proper motion; no companion to Altair is detected.",
+   "paper": {
+    "first_author": "Meshkat",
+    "year": 2026,
+    "title": "Searching for Planets around Altair with JWST/NIRcam",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.13132",
+    "bibcode": "2026arXiv261113132M"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04"
+}

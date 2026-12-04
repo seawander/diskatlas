@@ -2682,6 +2682,15 @@
    ]
   },
   {
+   "system": "hd-139614",
+   "image_id": "hd-139614_gpi2017-j",
+   "file": "images/hd-139614/hd-139614_gpi2017-j.png",
+   "ar": 1.0,
+   "flags": [
+    "GUTTER_EDGE:T(white)"
+   ]
+  },
+  {
    "system": "hd-141569",
    "image_id": "hd-141569_gemini-lights",
    "file": "images/hd-141569/hd-141569_gemini-lights.png",
@@ -3711,6 +3720,15 @@
    "ar": 1.08,
    "flags": [
     "GUTTER_EDGE:B(white)"
+   ]
+  },
+  {
+   "system": "hr-4796a",
+   "image_id": "hr-4796a_zimpol2020-i-pi",
+   "file": "images/hr-4796a/hr-4796a_zimpol2020-i-pi.png",
+   "ar": 0.86,
+   "flags": [
+    "GUTTER_EDGE:L(white)"
    ]
   },
   {
@@ -5919,7 +5937,7 @@
    ]
   }
  ],
- "n_ok": 4087,
- "n_total": 4741,
+ "n_ok": 4127,
+ "n_total": 4783,
  "missing": []
 }

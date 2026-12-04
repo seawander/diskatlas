@@ -11,7 +11,36 @@
  "categories": [
   "protoplanetary"
  ],
- "planets": [],
+ "planets": [
+  {
+   "name": "B",
+   "status": "confirmed",
+   "method": "imaging",
+   "note": "Imaged companion (~191 MJup) resolved with VLT/SPHERE IRDIS K1/K2, 2023",
+   "paper": {
+    "first_author": "Steimle",
+    "year": 2026,
+    "title": "ISPY: NaCo Imaging Survey for Planets around young stars - SPHERE follow-up observations reveal scattered-light disks, stellar binaries, and candidate exoplanets",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.35279",
+    "bibcode": "2026arXiv261135279S"
+   }
+  },
+  {
+   "name": "C",
+   "status": "confirmed",
+   "method": "imaging",
+   "note": "Imaged companion (~82 MJup) resolved with VLT/SPHERE IRDIS K1/K2, 2023",
+   "paper": {
+    "first_author": "Steimle",
+    "year": 2026,
+    "title": "ISPY: NaCo Imaging Survey for Planets around young stars - SPHERE follow-up observations reveal scattered-light disks, stellar binaries, and candidate exoplanets",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.35279",
+    "bibcode": "2026arXiv261135279S"
+   }
+  }
+ ],
  "images": [
   {
    "image_id": "hd-101412_gpi-qphi-h",
@@ -35,8 +64,31 @@
    },
    "file": "images/hd-101412/hd-101412_gpi-qphi-h.png",
    "epoch": "2018-03-19"
+  },
+  {
+   "image_id": "hd-101412_ispy-sphere-k1k2-bc",
+   "file": "images/hd-101412/hd-101412_ispy-sphere-k1k2-bc.png",
+   "type": "planet",
+   "facility": "VLT-SPHERE",
+   "instrument": "IRDIS",
+   "wavelength_um": 2.11,
+   "wavelength_label": "IRDIS K1/K2 (2.11/2.25 um); companions B and C",
+   "technique": "ADI",
+   "survey": "ISPY",
+   "content": "continuum",
+   "epoch": "2023-03-30",
+   "credit": "Steimle et al. 2026, Fig. 2 (left, crop)",
+   "paper": {
+    "first_author": "Steimle",
+    "year": 2026,
+    "title": "ISPY: NaCo Imaging Survey for Planets around Young stars - SPHERE follow-up observations reveal scattered-light disks, stellar binaries, and candidate exoplanets",
+    "journal": "A&A (accepted)",
+    "arxiv": "2611.35279",
+    "bibcode": "2026arXiv261135279S"
+   },
+   "note": "Companion detection: HD 101412 B at rho=174.5+/-1.3 mas, PA=181.19+/-0.26 deg (K1 contrast 5.203 mag; 191+/-30 MJup) and HD 101412 C at rho=515.4+/-1.0 mas, PA=149.26+/-0.14 deg (K1 contrast 6.386 mag; 82+/-13 MJup). Six-year CPM test makes both bound; B is stellar, C lies near the substellar boundary."
   }
  ],
  "notes": "Gemini-LIGHTS polarized-light non-detection; magnetic Herbig Ae, d~412 pc.",
- "last_updated": "2026-07-16"
+ "last_updated": "2026-12-04"
 }

@@ -1,0 +1,46 @@
+{
+ "id": "hd-1461",
+ "name": "HD 1461",
+ "alt_names": [
+  "HIP 1499",
+  "HR 72",
+  "2MASS J00184186-0803108"
+ ],
+ "simbad": "HD 1461",
+ "ra_deg": 4.674417,
+ "dec_deg": -8.053,
+ "dist_pc": 23.45,
+ "sptype": "G3V",
+ "region": "Isolated",
+ "categories": [
+  "debris"
+ ],
+ "notes": "New system (ISPY-SPHERE). The ingested planet-typed record is a refuted imaging candidate; known RV planets b/c should be added from the literature separately.",
+ "images": [
+  {
+   "image_id": "hd-1461_ispy-sphere-4s-candidate",
+   "file": "images/hd-1461/hd-1461_ispy-sphere-4s-candidate.png",
+   "type": "disk_scattered",
+   "facility": "VLT-SPHERE",
+   "instrument": "IRDIS",
+   "wavelength_um": 1.587,
+   "wavelength_label": "IRDIS H2/H3 (1.587/1.667 um); 4S candidate (refuted)",
+   "technique": "ADI",
+   "survey": "ISPY",
+   "content": "continuum",
+   "epoch": "2022-10-14",
+   "credit": "Steimle et al. 2026, Fig. 3 (left, crop)",
+   "paper": {
+    "first_author": "Steimle",
+    "year": 2026,
+    "title": "ISPY: NaCo Imaging Survey for Planets around Young stars - SPHERE follow-up observations reveal scattered-light disks, stellar binaries, and candidate exoplanets",
+    "journal": "A&A (accepted)",
+    "arxiv": "2611.35279",
+    "bibcode": "2026arXiv261135279S"
+   },
+   "note": "Published candidate, subsequently refuted: a 3.9 sigma (S/N=4.5), 12.83 mag point-like feature at rho=262.57+/-0.45 mas north of HD 1461 in the 2022 4S residuals. A November 2025 SPHERE epoch detects nothing at either the bound-companion or background-star position, and orbital fits including RVs/HGCA give no stable solution; the paper concludes it is likely non-Gaussian noise. Treated as a scattered-light/near-IR image of the system: no companion is confirmed."
+  }
+ ],
+ "planets": [],
+ "last_updated": "2026-12-04"
+}

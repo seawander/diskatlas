@@ -215,8 +215,31 @@
    },
    "epoch": "2023-04-04",
    "content": "line"
+  },
+  {
+   "image_id": "2mass-j15582981-2310077_h2-rgb",
+   "file": "images/2mass-j15582981-2310077/2mass-j15582981-2310077_h2-rgb.png",
+   "type": "disk_mm",
+   "facility": "JWST",
+   "instrument": "MIRI MRS",
+   "wavelength_um": 11.203,
+   "wavelength_label": "H2 S(1) 17.04 um (red) + S(3) 9.67 um (green) + S(5) 6.91 um (blue); proplyd dissociation front",
+   "technique": "other",
+   "survey": null,
+   "content": "line",
+   "epoch": "2023-04-04",
+   "credit": "Bajaj et al. 2026, Fig. 4 (J1558-2310, crop)",
+   "paper": {
+    "first_author": "Bajaj",
+    "year": 2026,
+    "title": "Discovery of Externally Irradiated 'Molecular Proplyds' in the Low-FUV Upper Scorpius star-forming region",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.38181",
+    "bibcode": "2026arXiv261138181B"
+   },
+   "note": "RGB composite of the continuum-subtracted H2 line maps showing the clearest cometary proplyd morphology: all five S(1)-S(5) lines trace a cusp opening toward delta Sco, with the dissociation front at ~220 au. FUV field 45 G0; H2 wind mass-loss rate 0.85e-9 Msun/yr. Individual S(1)/S(3)/S(5) maps from the same MIRI data are already in the atlas (Bajaj et al. 2026, AJ 172, 161)."
   }
  ],
  "notes": "Class II disk; JWST/MIRI MRS (Bajaj et al. 2026, arXiv:2607.21733). Distance from paper Table 1.",
- "last_updated": "2026-09-11"
+ "last_updated": "2026-12-04"
 }

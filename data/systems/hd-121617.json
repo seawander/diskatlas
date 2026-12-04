@@ -189,10 +189,33 @@
     "bibcode": "2026A&A...705A.195M"
    },
    "epoch": "2022-2023"
+  },
+  {
+   "image_id": "hd-121617_ispy-sphere-h2",
+   "file": "images/hd-121617/hd-121617_ispy-sphere-h2.png",
+   "type": "disk_scattered",
+   "facility": "VLT-SPHERE",
+   "instrument": "IRDIS",
+   "wavelength_um": 1.587,
+   "wavelength_label": "IRDIS H2/H3 (1.587/1.667 um); scattered-light ring + candidate [b]",
+   "technique": "ADI",
+   "survey": "ISPY",
+   "content": "continuum",
+   "epoch": "2023-03-30",
+   "credit": "Steimle et al. 2026, Fig. 1 (left, crop)",
+   "paper": {
+    "first_author": "Steimle",
+    "year": 2026,
+    "title": "ISPY: NaCo Imaging Survey for Planets around Young stars - SPHERE follow-up observations reveal scattered-light disks, stellar binaries, and candidate exoplanets",
+    "journal": "A&A (accepted)",
+    "arxiv": "2611.35279",
+    "bibcode": "2026arXiv261135279S"
+   },
+   "note": "PCA-ARDI H2 residual recovering the full scattered-light ring (disk 50-106 au; 500 mas ~ 59 au). White arrow marks the single-epoch candidate HD 121617 [b] at rho=1.315+/-0.019 arcsec, PA=200.35 deg, H2 contrast 11.92 mag (~4.8 MJup if bound); its nature is not settled (background not excluded)."
   }
  ],
  "notes": null,
- "last_updated": "2026-09-15",
+ "last_updated": "2026-12-04",
  "plx_mas": 8.4825,
  "mags": {
   "B": 7.36,

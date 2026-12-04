@@ -60847,5 +60847,317 @@
   "date": "2026-10-23",
   "title": "The Nearest, Brightest Debris Disk Host Stars: Updated Photosphere Models and Dust Properties",
   "reason": "Photosphere/SED modelling of bright debris-disk hosts - no sky-image panels."
+ },
+ "2611.02753": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "The colors of protoplanetary disks: Impact of nonspherical dust particles on the polarized and total intensity",
+  "reason": "Radiative-transfer modelling of dust grain shapes and synthetic polarization - model predictions, no sky-image panels."
+ },
+ "2501.10488": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Searching for substellar companion candidates with Gaia: III. Search for companions of members ...",
+  "reason": "Gaia astrometric/proper-motion anomaly search - astrometry only, no imaging."
+ },
+ "2610.41880": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "The Unusual X-Ray Spectrum of R Mon",
+  "reason": "X-ray spectroscopy of R Mon - no sky-image panel."
+ },
+ "2611.32856": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "MINDS: The mid-infrared spectrum of the disk, jets, and winds of DG Tau",
+  "reason": "JWST/MIRI MRS spectrum and line analysis - spectra, no new sky-image panels (the atlas already has MIRI MRS maps for DG Tau)."
+ },
+ "2303.09409": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Repeating Outbursts from the Young Stellar Object Gaia23bab (=SPICY 97589)",
+  "reason": "Photometric/spectroscopic monitoring of an outburst - light curves and spectra."
+ },
+ "2502.09523": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Rosette Nebula Outburst Gaia 24djk from the Young Stellar Object V557 Mon",
+  "reason": "Outburst photometry/spectroscopy - no disk image panels."
+ },
+ "2511.17884": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "A New FU Orionis Accretion Outburst in the W5 H II Region",
+  "reason": "Outburst spectroscopy/photometry - no sky-image panels."
+ },
+ "2610.36369": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "The formation of silicon-carbon chain molecules in IRC+10216",
+  "reason": "Chemical modelling of the IRC+10216 envelope - no disk images."
+ },
+ "2108.05406": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "LkHa 225 (V1318 Cyg) South in Outburst",
+  "reason": "Outburst spectroscopy of a binary YSO - no new sky-image panels."
+ },
+ "2204.01824": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "The Young Binary DQ Tau Produces Another X-Ray Flare Near Periastron",
+  "reason": "X-ray flare analysis - no sky images."
+ },
+ "2611.16077": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Desorption of water from cosmic silicates",
+  "reason": "Laboratory/experimental study of water desorption - no astronomical images."
+ },
+ "2611.16805": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Radiative Transfer Modeling of Multi-Shell Molecular Outflows in the Class 0 Protostar IRAS 15398-3359",
+  "reason": "Radiative-transfer models of outflow shells - model predictions, no observations."
+ },
+ "2602.07731": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Dynamical Mass Constraints on Transition Disk Perturbers Using the G23H Catalog",
+  "reason": "Dynamical-mass/kinematic analysis of transition-disk perturbers - no sky-image panels."
+ },
+ "2611.14723": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "The Gaia-alerted 2024--2025 brightening of V346 Nor",
+  "reason": "Photometric/spectroscopic monitoring of an FUor brightening - no disk images."
+ },
+ "2610.05118": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "SPHERE/ZIMPOL observations of the symbiotic system R Aquarii: II. Dynamics of the dust in the ...",
+  "reason": "Symbiotic star R Aqr dust dynamics - not a protoplanetary/debris disk or companion system (out of scope)."
+ },
+ "2611.07305": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Using Structure Functions to Characterize Protoplanetary Disk Velocity Residuals",
+  "reason": "Structure-function analysis of CO velocity residuals - no sky-image product."
+ },
+ "2611.02934": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Revealing the dusty shell of the semi-regular variable V CVn",
+  "reason": "AGB/semi-regular variable dusty shell - out of scope."
+ },
+ "2611.04332": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Fitting Resonant Exoplanets Orbits. I. Properties and Applications of Fixed-Point Orbits",
+  "reason": "Orbit-fitting theory for resonant exoplanets - no images."
+ },
+ "2602.15611": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Searching for axionlike particle dark matter with time-domain polarization: Constraints from a ...",
+  "reason": "Axion dark-matter analysis of polarization time series - no sky-image panels."
+ },
+ "2610.38685": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Infrared spectroscopy of the longest-period Galactic Mira variables from Palomar Gattini-IR",
+  "reason": "Mira spectroscopy - no sky images."
+ },
+ "2610.33991": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Properties of Oxygen-rich Asymptotic Giant Branch stars in the LMC and the Milky Way",
+  "reason": "AGB photospheric/SED analysis - out of scope, no images."
+ },
+ "2609.27997": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "ALMA's Sharpest View of IRAS 08544-4431: Unveiling the Dust Distribution Asymmetries in the Circumbinary ...",
+  "reason": "Post-AGB circumbinary dust disk - evolved-star environment, outside the protoplanetary/debris-disk scope."
+ },
+ "2611.02485": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Planet-gap-induced Ice Lines form Observable Dust Rings in Protoplanetary Disks",
+  "reason": "Model predictions of ice lines/dust rings - no observations."
+ },
+ "2611.28869": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Evaluating VLT SPHERE for Probing Diffuse Circumstellar Regions of Evolved Stars",
+  "reason": "Method study on evolved-star envelopes - out of scope, no disk images."
+ },
+ "2611.12543": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Kinematic Signatures of Stellar Flybys in Protoplanetary Discs",
+  "reason": "Hydrodynamical models of stellar flybys - model predictions."
+ },
+ "2611.13260": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Beyond the Fast Rotators: A JWST Multi-Cycle Treasury Survey of Substellar Weather",
+  "reason": "Brown-dwarf/substellar weather survey - not circumstellar disks/companions around stars in scope."
+ },
+ "2611.10103": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "DMAJOR: A JWST Legacy Survey of Protoplanetary Disks",
+  "reason": "Proposal/overview paper for a future JWST legacy survey - no observations yet."
+ },
+ "2609.17024": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "The evolution of discs and the epoch of formation of giant planets around solar-type stars",
+  "reason": "Review of disc evolution and planet-formation epochs - reproduces published results, no new images."
+ },
+ "2611.04676": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Missing Outer Rings in the exoALMA Sample: Physical Mechanisms Suppressing Dust Ring Formation",
+  "reason": "Analysis of exoALMA ring statistics - no new sky-image panels."
+ },
+ "2611.29585": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Temporal Evolution of Inner Circumstellar Geometry in Herbig Ae/Be Stars Revealed by Multi-epoch ...",
+  "reason": "Spectropolarimetry (I/P/theta/Q/U vs velocity) - no sky-image panels."
+ },
+ "2611.31363": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Refining the Architecture of the Quadruple Pre-main-sequence System HD 98800: Improved Orbits, ...",
+  "reason": "Orbit/RV analysis; the CHARA image is of the four stellar components, not the circumbinary disk."
+ },
+ "2611.01209": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "exoALMA XXV: A Statistical Analysis of Gaseous Substructure in Low-inclination Disks",
+  "reason": "Statistical analysis of model-subtracted velocity residuals - no new sky images."
+ },
+ "2611.07253": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Coordinated Space and Ground Monitoring of Accretion Bursts in a Protoplanetary Disk: MIRI and ...",
+  "reason": "MIRI spectra and light curves of accretion bursts - no sky-image panels."
+ },
+ "2604.21803": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "MINDS: Intertwined evolution of dust and gas in large planet-forming disks: Diversity driven by ...",
+  "reason": "Line maps mostly duplicate existing MINDS H2 records; the paper is a comparative analysis with no new continuum sky images."
+ },
+ "2611.41459": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Kinematics of terrestrial zone CO gas in the HD 131488 debris disk from CRIRES+",
+  "reason": "CRIRES+ spectra and line profiles - no sky-image panels."
+ },
+ "2611.38452": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "JWST Edge-on Disk Ice (JEDIce): An Analysis of PAH Signatures in Edge-on Class II T Tauri Disks",
+  "reason": "PAH band-ratio maps and spectra only; targets already have MIRI/NIRSpec H2 maps."
+ },
+ "2611.07405": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "No Significant Rotation of the Spiral Structure in the IM Lup Protoplanetary Disk",
+  "reason": "Re-analysis of the same four ALMA epochs already in the atlas; only re-modelled/profiled images, no new sky data."
+ },
+ "2611.26774": {
+  "status": "excluded",
+  "date": "2026-12-04",
+  "title": "Searching for substellar companion candidates with Gaia: IV. New planetary-mass companions found in debris disks",
+  "reason": "Gaia astrometry only - no sky images."
+ },
+ "2612.02320": {
+  "status": "ingested",
+  "date": "2026-12-04",
+  "title": "A Compact Continuum Source Inside the UX Tau A Cavity",
+  "reason": "Rodriguez et al. 2026 ALMA Band 6 70 mas: 1.3 mm continuum (compact cavity source S/N 6.2 + 36 au ring) and 12CO J=2-1 moment-1 (+2, ux-tau)."
+ },
+ "2610.35548": {
+  "status": "ingested",
+  "date": "2026-12-04",
+  "title": "A Warped Dust Ring in the CQ Tau Disk",
+  "reason": "Ishibashi et al. 2026 ALMA 1.3 mm PRIISM real-part reconstruction of the CQ Tau warped ring (+1, cq-tau); flagged as a distinct reconstruction from the existing CLEAN 1.3 mm records."
+ },
+ "2610.37792": {
+  "status": "ingested",
+  "date": "2026-12-04",
+  "title": "Searching for Circumplanetary Dust in the Cavity of the AB Aurigae Disk with ALMA",
+  "reason": "Jiang et al. 2026 ALMA Band 7 0.88 mm continuum, 30 mas CPD search (+1, ab-aur); 3-sigma 60 uJy upper limit at the proposed protoplanet locations."
+ },
+ "2611.34613": {
+  "status": "ingested",
+  "date": "2026-12-04",
+  "title": "Discovery of Trailing Spiral Dust Alignment in the Dust Polarization of HL Tau at lambda = 2.1 mm",
+  "reason": "Xu et al. 2026 ALMA Band 4 2.1 mm: Stokes I, debiased polarized intensity and polarization-vector map (+3, hl-tau); first 2.1 mm coverage."
+ },
+ "2610.06332": {
+  "status": "ingested",
+  "date": "2026-12-04",
+  "title": "Shadows cast by precessing annuli as evidence for an inclined planet in HD 139614",
+  "reason": "Milsom et al. 2026 GPI and SPHERE multi-epoch scattered-light images (+3, hd-139614: GPI 2017 J, GPI 2018 H, SPHERE 2018 J); same-dataset earlier epochs skipped."
+ },
+ "2609.28166": {
+  "status": "ingested",
+  "date": "2026-12-04",
+  "title": "The dust in Sauron's eye: Observational and experimental results on the debris disk around HR 4796",
+  "reason": "Bonduelle et al. 2026 new ZIMPOL R/I and IRDIS BB_J total-intensity + Q_phi panels (+6, hr-4796a)."
+ },
+ "2611.41389": {
+  "status": "ingested",
+  "date": "2026-12-04",
+  "title": "A candidate binary companion in the CQ Tau transitional disk",
+  "reason": "Antoniucci et al. 2026 LBT SHARK-VIS H-alpha/continuum and SHARK-NIR H images of CQ Tau (+3) plus zooms of the 27 mas candidate stellar companion (+2)."
+ },
+ "2611.27643": {
+  "status": "ingested",
+  "date": "2026-12-04",
+  "title": "Hints of planet formation in progress around DR Tau from observations with LBT SHARK-NIR and SHARK-VIS",
+  "reason": "Mesa et al. 2026 SHARK-NIR Pa-beta/H and SHARK-VIS H-alpha images of DR Tau (+3); no accretion-line excess at the compact structures."
+ },
+ "2612.00183": {
+  "status": "ingested",
+  "date": "2026-12-04",
+  "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H-alpha Census",
+  "reason": "Li et al. 2026 MUSE H-alpha census: the new HD 34282 candidate CC1 (SNR 5.3 at 227 mas) ingested (+1); the 60-panel survey gallery and limit curves excluded."
+ },
+ "2406.00107": {
+  "status": "ingested",
+  "date": "2026-12-04",
+  "title": "Direct Imaging Detection of the Protoplanet AB Aur b at Wavelengths Covering Pa-beta",
+  "reason": "Currie 2026 SCExAO/CHARIS Pa-beta re-detection of the disputed AB Aur b plus the reprocessed Keck/NIRC2 non-detection (+2, ab-aur)."
+ },
+ "2611.35279": {
+  "status": "ingested",
+  "date": "2026-12-04",
+  "title": "ISPY: NaCo Imaging Survey for Planets around young stars - SPHERE follow-up observations reveal scattered-light disks, stellar binaries, and candidate exoplanets",
+  "reason": "Steimle et al. 2026 SPHERE follow-up: 8 panels (HD 121617 ring+candidate, MWC 614 edge-on disk, HD 181327 ring, HD 101412 B+C, HD 131511 B, eps Sgr B, HD 59659 4S candidate, HD 1461 refuted 4S candidate); new systems created (hd-1461, hd-59659, hd-131511, hd-169022). Non-detections without sky panels excluded."
+ },
+ "2611.13132": {
+  "status": "ingested",
+  "date": "2026-12-04",
+  "title": "Searching for Planets around Altair with JWST/NIRcam",
+  "reason": "Meshkat et al. 2026 JWST/NIRCam F444W/F200W MASK430R coronagraphic imaging of Altair (+3 records; imaged non-detections, all candidate point sources are background stars). New system altair."
+ },
+ "2611.38181": {
+  "status": "ingested",
+  "date": "2026-12-04",
+  "title": "Discovery of Externally Irradiated 'Molecular Proplyds' in the Low-FUV Upper Scorpius star-forming region",
+  "reason": "Bajaj et al. 2026 MIRI/IFU H2 morphology maps of three externally photoevaporating disks (+3; J1558-2310, J1606-1841, J1610-1919; new system 2mass-j16100541-1919362)."
+ },
+ "2611.12504": {
+  "status": "ingested",
+  "date": "2026-12-04",
+  "title": "ALMA detection of continuum emission from GQ Lup B",
+  "reason": "Pirola et al. 2026 ALMA Band 7 0.89 mm 5.8-sigma detection of the dusty disk around GQ Lup B (+1, gq-lup)."
  }
 }
