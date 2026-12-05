@@ -23,7 +23,6 @@ permissions:
   contents: read
   pages: write
   id-token: write
-  actions: write   # re-run cleanup: delete the earlier attempt's github-pages artifact
 
 concurrency:
   group: pages
@@ -67,22 +66,6 @@ jobs:
           sed -i -E "s|(src=\"frontend/[A-Za-z0-9_.-]+\.js)\"|\1?v=${v}\"|g; s|(href=\"frontend/style\.css)\"|\1?v=${v}\"|g" index.html
           grep -n "?v=${v}" index.html
       - uses: actions/configure-pages@v5
-      # A re-run keeps the previous attempt's `github-pages` artifact, and
-      # deploy-pages@v4 hard-fails when a run contains more than one
-      # ("Multiple artifacts named github-pages were unexpectedly found";
-      # hit 2026-12-04 on run 47276199146 attempt 2). The Pages backend also
-      # expects the artifact to be named exactly `github-pages`, so rather than
-      # renaming it, delete the earlier attempt's copy before uploading.
-      - name: Drop stale github-pages artifacts from earlier attempts
-        if: github.run_attempt > 1
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts" \
-            --paginate --jq '.artifacts[] | select(.name=="github-pages") | .id' |
-          while read -r id; do
-            [ -n "$id" ] && gh api -X DELETE "repos/${{ github.repository }}/actions/artifacts/$id"
-          done
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
