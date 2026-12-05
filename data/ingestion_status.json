@@ -1,6 +1,6 @@
 {
  "_doc": "Per-survey ingestion state. entries/coords/images: done|partial|todo. Update on every ingest.",
- "updated": "2026-12-04 weekly catch-up (2026-10-23 to 12-04, 42 days): 55 hits, 17 papers ingested / 38 excluded (+55 records, +9 systems). Batch 1 (14 papers, +42): UX Tau A, CQ Tau warped ring + SHARK companion, AB Aur 0.88 mm + CHARIS Pa-beta, HL Tau Band 4 polarization, HD 139614 epochs, HR 4796A ZIMPOL/IRDIS, DR Tau, HD 34282 CC1, ISPY-SPHERE (+4 systems), Altair (+1), Upper Sco proplyds (+1), GQ Lup B. Batch 2 (3 papers, +13): HD 179218 CO isotopologue maps (+9), 51 Eri b 2021 K1 epoch (+1), Taurus-Auriga SMA detections (+3, +3 systems). Atlas 988 systems / 4796 records / 876 papers, 0 errors / 0 warnings.",
+ "updated": "2026-12-04 weekly catch-up (2026-10-23 to 12-04, 42 days): 55 hits, 17 papers ingested / 38 excluded (+55 records, +9 systems). Batch 1 (14 papers, +42): UX Tau A, CQ Tau warped ring + SHARK companion, AB Aur 0.88 mm + CHARIS Pa-beta, HL Tau Band 4 polarization, HD 139614 epochs, HR 4796A ZIMPOL/IRDIS, DR Tau, HD 34282 CC1, ISPY-SPHERE (+4 systems), Altair (+1), Upper Sco proplyds (+1), GQ Lup B. Batch 2 (3 papers, +13): HD 179218 CO isotopologue maps (+9), 51 Eri b 2021 K1 epoch (+1), Taurus-Auriga SMA detections (+3, +3 systems). Atlas 988 systems / 4801 records / 876 papers (51 Eri: added the five GRAVITY/GRAVITY+ Fig. 1 panels), 0 errors / 0 warnings.",
  "surveys": {
   "DSHARP": {
    "entries": "done",

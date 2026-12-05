@@ -272,10 +272,120 @@
     "bibcode": "2026arXiv261125120B"
    },
    "note": "SPHERE/IRDIS K1 detection image from 2021-10-28: SNR map after KLIP + forward-model matched filtering; 51 Eri b detected at 5.8 sigma SW of the star (star + hatched coronagraphic mask at centre); light-blue GRAVITY fibre pointings from 2021-01-23 and 2025-10-03 overlaid; new epoch (atlas previously 2015-2017, 2022-2024)."
+  },
+  {
+   "image_id": "51-eri_gravity-2022-01-23-chi2",
+   "file": "images/51-eri/51-eri_gravity-2022-01-23-chi2.png",
+   "type": "planet",
+   "facility": "VLTI-GRAVITY",
+   "instrument": "GRAVITY",
+   "wavelength_um": 2.2,
+   "wavelength_label": "K band 2.2 um; GRAVITY chi2(no planet) - chi2(planet) detection map of 51 Eri b (~60 mas fiber field)",
+   "technique": "interferometry",
+   "content": "continuum",
+   "epoch": "2022-01-23",
+   "credit": "Balmer et al. 2026, Fig. 1 (crop)",
+   "paper": {
+    "first_author": "Balmer",
+    "year": 2026,
+    "title": "On the High Eccentricity Orbit of 51 Eri b and Constraints on Interactions with a Second Companion",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.25120",
+    "bibcode": "2026arXiv261125120B"
+   },
+   "note": "GRAVITY dual-field off-axis detection of 51 Eri b on 2022-01-23: chi2(no planet) - chi2(planet) likelihood map over the GRAVITY science-fibre field (~60 mas in dRA/dec), combining an incoherent polynomial stellar-leakage term with a coherent T-dwarf-spectrum point source. One of the five GRAVITY/GRAVITY+ epochs of Fig. 1b-f (panel a is the SPHERE K1 image, recorded separately)."
+  },
+  {
+   "image_id": "51-eri_gravity-2022-09-15-chi2",
+   "file": "images/51-eri/51-eri_gravity-2022-09-15-chi2.png",
+   "type": "planet",
+   "facility": "VLTI-GRAVITY",
+   "instrument": "GRAVITY",
+   "wavelength_um": 2.2,
+   "wavelength_label": "K band 2.2 um; GRAVITY chi2(no planet) - chi2(planet) detection map of 51 Eri b (~60 mas fiber field)",
+   "technique": "interferometry",
+   "content": "continuum",
+   "epoch": "2022-09-15",
+   "credit": "Balmer et al. 2026, Fig. 1 (crop)",
+   "paper": {
+    "first_author": "Balmer",
+    "year": 2026,
+    "title": "On the High Eccentricity Orbit of 51 Eri b and Constraints on Interactions with a Second Companion",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.25120",
+    "bibcode": "2026arXiv261125120B"
+   },
+   "note": "GRAVITY dual-field off-axis detection of 51 Eri b on 2022-09-15: chi2(no planet) - chi2(planet) likelihood map over the GRAVITY science-fibre field (~60 mas in dRA/dec), combining an incoherent polynomial stellar-leakage term with a coherent T-dwarf-spectrum point source. One of the five GRAVITY/GRAVITY+ epochs of Fig. 1b-f (panel a is the SPHERE K1 image, recorded separately)."
+  },
+  {
+   "image_id": "51-eri_gravity-plus-2024-11-15-chi2",
+   "file": "images/51-eri/51-eri_gravity-plus-2024-11-15-chi2.png",
+   "type": "planet",
+   "facility": "VLTI-GRAVITY",
+   "instrument": "GRAVITY+",
+   "wavelength_um": 2.2,
+   "wavelength_label": "K band 2.2 um; GRAVITY+ chi2(no planet) - chi2(planet) detection map of 51 Eri b (~60 mas fiber field)",
+   "technique": "interferometry",
+   "content": "continuum",
+   "epoch": "2024-11-15",
+   "credit": "Balmer et al. 2026, Fig. 1 (crop)",
+   "paper": {
+    "first_author": "Balmer",
+    "year": 2026,
+    "title": "On the High Eccentricity Orbit of 51 Eri b and Constraints on Interactions with a Second Companion",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.25120",
+    "bibcode": "2026arXiv261125120B"
+   },
+   "note": "GRAVITY+ monitoring detection of 51 Eri b on 2024-11-15: chi2(no planet) - chi2(planet) likelihood map over the GRAVITY science-fibre field (~60 mas in dRA/dec), combining an incoherent polynomial stellar-leakage term with a coherent T-dwarf-spectrum point source. One of the five GRAVITY/GRAVITY+ epochs of Fig. 1b-f (panel a is the SPHERE K1 image, recorded separately)."
+  },
+  {
+   "image_id": "51-eri_gravity-plus-2024-12-18-chi2",
+   "file": "images/51-eri/51-eri_gravity-plus-2024-12-18-chi2.png",
+   "type": "planet",
+   "facility": "VLTI-GRAVITY",
+   "instrument": "GRAVITY+",
+   "wavelength_um": 2.2,
+   "wavelength_label": "K band 2.2 um; GRAVITY+ chi2(no planet) - chi2(planet) detection map of 51 Eri b (~60 mas fiber field)",
+   "technique": "interferometry",
+   "content": "continuum",
+   "epoch": "2024-12-18",
+   "credit": "Balmer et al. 2026, Fig. 1 (crop)",
+   "paper": {
+    "first_author": "Balmer",
+    "year": 2026,
+    "title": "On the High Eccentricity Orbit of 51 Eri b and Constraints on Interactions with a Second Companion",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.25120",
+    "bibcode": "2026arXiv261125120B"
+   },
+   "note": "GRAVITY+ monitoring detection (strong) of 51 Eri b on 2024-12-18: chi2(no planet) - chi2(planet) likelihood map over the GRAVITY science-fibre field (~60 mas in dRA/dec), combining an incoherent polynomial stellar-leakage term with a coherent T-dwarf-spectrum point source. One of the five GRAVITY/GRAVITY+ epochs of Fig. 1b-f (panel a is the SPHERE K1 image, recorded separately)."
+  },
+  {
+   "image_id": "51-eri_gravity-plus-2025-10-03-chi2",
+   "file": "images/51-eri/51-eri_gravity-plus-2025-10-03-chi2.png",
+   "type": "planet",
+   "facility": "VLTI-GRAVITY",
+   "instrument": "GRAVITY+",
+   "wavelength_um": 2.2,
+   "wavelength_label": "K band 2.2 um; GRAVITY+ chi2(no planet) - chi2(planet) detection map of 51 Eri b (~60 mas fiber field)",
+   "technique": "interferometry",
+   "content": "continuum",
+   "epoch": "2025-10-03",
+   "credit": "Balmer et al. 2026, Fig. 1 (crop)",
+   "paper": {
+    "first_author": "Balmer",
+    "year": 2026,
+    "title": "On the High Eccentricity Orbit of 51 Eri b and Constraints on Interactions with a Second Companion",
+    "journal": "arXiv e-prints",
+    "arxiv": "2611.25120",
+    "bibcode": "2026arXiv261125120B"
+   },
+   "note": "GRAVITY+ monitoring detection (strong) of 51 Eri b on 2025-10-03: chi2(no planet) - chi2(planet) likelihood map over the GRAVITY science-fibre field (~60 mas in dRA/dec), combining an incoherent polynomial stellar-leakage term with a coherent T-dwarf-spectrum point source. One of the five GRAVITY/GRAVITY+ epochs of Fig. 1b-f (panel a is the SPHERE K1 image, recorded separately)."
   }
  ],
  "notes": null,
- "last_updated": "2026-12-04",
+ "last_updated": "2026-12-05",
  "plx_mas": 33.439,
  "mags": {
   "B": 5.486,

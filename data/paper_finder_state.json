@@ -61170,7 +61170,7 @@
   "status": "ingested",
   "date": "2026-12-04",
   "title": "On the High Eccentricity Orbit of 51 Eri b and Constraints on Interactions with a Second Companion",
-  "reason": "Balmer et al. 2026: SPHERE/IRDIS K1 2021-10-28 SNR map showing the 5-sigma re-detection of 51 Eri b (+1, 51-eri); a new epoch vs the existing 2015-2017 and 2025 records. JWST F444W panel not re-ingested (duplicate)."
+  "reason": "Balmer et al. 2026: full Fig. 1 ingested - SPHERE/IRDIS K1 2021-10-28 SNR map (5.8-sigma re-detection) plus the five GRAVITY/GRAVITY+ chi2(no planet)-chi2(planet) detection maps (2022-01-23, 2022-09-15, 2024-11-15, 2024-12-18, 2025-10-03) (+6, 51-eri). JWST F444W panel not re-ingested (duplicate of 2503.13608)."
  },
  "2611.21884": {
   "status": "ingested",
