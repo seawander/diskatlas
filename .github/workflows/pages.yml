@@ -32,6 +32,13 @@ jobs:
   # Re-run the same guards before publishing, so a bad commit never deploys.
   verify:
     runs-on: ubuntu-latest
+    # actions:write is scoped to THIS job only. It is needed to delete a stale
+    # github-pages artifact on re-runs (below). Do not add it to the deploy job:
+    # broadening that job's token makes the Pages deployment API reject the
+    # deploy ("Deployment failed, try again later." — isolated 2026-12-05).
+    permissions:
+      contents: read
+      actions: write
     steps:
       - uses: actions/checkout@v4
         with:
@@ -42,6 +49,21 @@ jobs:
       - run: python3 backend-data/validate.py
       - run: python3 backend-infra/check_data_sync.py
       - run: python3 backend-infra/check_images.py
+      # A re-run keeps the earlier attempt's `github-pages` artifact, and
+      # deploy-pages@v4 fails when a run contains more than one ("Multiple
+      # artifacts named github-pages were unexpectedly found"; 2026-12-04,
+      # run 47276199146 attempt 2). Delete the stale copy before the deploy job
+      # uploads a fresh one.
+      - name: Drop stale github-pages artifacts from earlier attempts
+        if: github.run_attempt > 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts" \
+            --paginate --jq '.artifacts[] | select(.name=="github-pages") | .id' |
+          while read -r id; do
+            [ -n "$id" ] && gh api -X DELETE "repos/${{ github.repository }}/actions/artifacts/$id"
+          done
 
   deploy:
     needs: verify
