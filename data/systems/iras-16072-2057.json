@@ -87,8 +87,32 @@
    },
    "epoch": "2023",
    "content": "continuum"
+  },
+  {
+   "image_id": "iras-16072-2057_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/iras-16072-2057/iras-16072-2057_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://www.cosmos.esa.int/web/gaia/dr4-quick-look-images-and-supplementary-data-for-373-diffuse-light-candidates/",
+   "note": "Gaia DR4 source_id 6243839046209540864 (match 0.35\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
+   },
+   "epoch": "2014-2020"
   }
  ],
  "notes": "First-published SPHERE/IRDIS H-band polarimetric image (DESTINYS). Extremely clean detection of a moderately inclined disk with a 25 au inner cavity and clearly resolved back side; the fifth brightest disk of the entire NIR census, visible even in the intensity image on top of the stellar PSF. Disk features: cavity + back side (Garufi et al. 2026, Table A.5/Fig. A.1).",
- "last_updated": "2026-07-06"
+ "last_updated": "2026-12-11"
 }

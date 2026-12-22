@@ -903,6 +903,30 @@
    "note": "Peak-intensity (moment 8) map of 13CO J=2-1 emission over the full TW Hya gas disk, made from the combined short- and long-baseline data; color = 13CO peak intensity, gray contours = 10 and 50 sigma of the Band 6 1.3 mm continuum map from the longest baselines only (1 sigma = 5.3 uJy/beam). Extended gas with no compact counterpart at the 52 au dust blob. Yellow ellipse = 13CO beam (0.13\"x0.12\"), gray ellipse inside = continuum beam. Epoch spans both epochs (archival short baselines 2016-2017 + 2021 long baselines) since both datasets are combined in this map."
   },
   {
+   "image_id": "tw-hya_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/tw-hya/tw-hya_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://www.cosmos.esa.int/web/gaia/dr4-quick-look-images-and-supplementary-data-for-373-diffuse-light-candidates/",
+   "note": "Gaia DR4 source_id 5401795662560500352 (match 1.13\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
+   },
+   "epoch": "2014-2020"
+  },
+  {
    "image_id": "tw-hya_muse-ha-li26",
    "file": "images/tw-hya/tw-hya_muse-ha-li26.png",
    "type": "disk_scattered",

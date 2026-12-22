@@ -45,8 +45,32 @@
    },
    "epoch": "2022-02-01",
    "content": "continuum"
+  },
+  {
+   "image_id": "gaia-dr2-5854897321965963264_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/gaia-dr2-5854897321965963264/gaia-dr2-5854897321965963264_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://www.cosmos.esa.int/web/gaia/dr4-quick-look-images-and-supplementary-data-for-373-diffuse-light-candidates/",
+   "note": "Gaia DR4 source_id 5854897321965963264 (match 0.65\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
+   },
+   "epoch": "2014-2020"
   }
  ],
  "notes": "First-published SPHERE/IRDIS H-band polarimetric image (DESTINYS). Signal clearly visible around the coronagraph out to 0.2\", with fainter signal detected out to 0.6\" (especially to the West), suggesting a relatively inclined disk with P.A. 10-20 deg. Disk features: ring (Garufi et al. 2026, Table A.5/Fig. A.1).",
- "last_updated": "2026-07-11"
+ "last_updated": "2026-12-11"
 }

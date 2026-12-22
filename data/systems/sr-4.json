@@ -148,10 +148,34 @@
     "bibcode": "2026arXiv261002619C"
    },
    "note": "AS 206 (SR 4; J16255615-2420481, 135 pc, K4.5): marginally resolved in the SMA image; F_294GHz = 107.4 +/- 6.7 mJy (Table 4 visibility-domain MCMC fits); R_95% disk = 0.23\" from high-angular-resolution imaging (quoted from Shoshi et al. 2025 in Table 1). Image covers the 8\"-wide square field centred on the source peak, white contours from 3 sigma in 3-sigma steps, hatched ellipse = synthesized beam. The 286-298 GHz data come from the SMA 270 GHz tracks 270GHz-2a (2022-05-23, EXT config) and 270GHz-1 (2023-08-29, COM config), concatenated to a 0.8\"-1.2\" FWHM beam (typically ~1.0\" at the 302 GHz LO); the paper does not state per-target track assignments."
+  },
+  {
+   "image_id": "sr-4_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/sr-4/sr-4_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://www.cosmos.esa.int/web/gaia/dr4-quick-look-images-and-supplementary-data-for-373-diffuse-light-candidates/",
+   "note": "Gaia DR4 source_id 6049142410542091648 (match 0.60\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
+   },
+   "epoch": "2014-2020"
   }
  ],
  "notes": null,
- "last_updated": "2026-10-06",
+ "last_updated": "2026-12-11",
  "plx_mas": 7.4208,
  "mags": {
   "V": 12.8,

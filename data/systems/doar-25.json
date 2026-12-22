@@ -433,6 +433,30 @@
    "note": "8''-wide square continuum cutout (286-294 GHz; SMA 302 GHz LO beam ~1.0'' FWHM). DoAr 25 is the largest, clearly spatially resolved disk in this panel set: a smooth, roughly circular, azimuthally symmetric source about 2'' across with a slightly hollowed centre, peak ~260 mJy beam^-1 on the 0-298 mJy beam^-1 colour scale, visibility-fit F_294 GHz = 426.2 +/- 24.6 mJy (Table 5). Table 1 quotes R_95% = 1.1'' (138 pc), and Sec. 4 names DoAr 25 (with WSB 31 and GSS 39) as one of the three most spatially extended disks of the SMA sample, noting its missing short spacings relative to Cox et al. 2017 / Dasgupta et al. 2025. A few marginal 3-sigma noise contours appear in the field. The 286-298 GHz data come from the SMA 270 GHz tracks 270GHz-2a (2022-05-23, EXT) and 270GHz-1 (2023-08-29, COM); DoAr 25 was one of the gain-phase self-calibration targets, but the paper does not assign tracks to individual targets."
   },
   {
+   "image_id": "doar-25_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/doar-25/doar-25_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://www.cosmos.esa.int/web/gaia/dr4-quick-look-images-and-supplementary-data-for-373-diffuse-light-candidates/",
+   "note": "Gaia DR4 source_id 6049118388788178816 (match 0.63\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
+   },
+   "epoch": "2014-2020"
+  },
+  {
    "image_id": "doar-25_muse-ha-li26",
    "file": "images/doar-25/doar-25_muse-ha-li26.png",
    "type": "disk_scattered",

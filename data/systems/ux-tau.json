@@ -213,10 +213,34 @@
     "bibcode": "2026arXiv261202320R"
    },
    "note": "12CO J=2-1 intensity-weighted first-moment (v0) map (beam 0.086\" x 0.073\", 12.2 x 10.3 au) showing the ordered Keplerian rotation of the UX Tau A disk. Black lines mark the disk orientation and their intersection the CO kinematic dynamical center; the gray ellipse at disk center marks the region excluded from the kinematic fit. Larger field of view than the continuum panel. Same project 2021.1.00994.S and 2021-2022 epochs as the continuum record."
+  },
+  {
+   "image_id": "ux-tau_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/ux-tau/ux-tau_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://www.cosmos.esa.int/web/gaia/dr4-quick-look-images-and-supplementary-data-for-373-diffuse-light-candidates/",
+   "note": "Gaia DR4 source_id 3314508626912857472 (match 0.39\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
+   },
+   "epoch": "2014-2020"
   }
  ],
  "notes": null,
- "last_updated": "2026-12-04",
+ "last_updated": "2026-12-11",
  "mags": {
   "U": 11.23,
   "B": 11.84,

@@ -1318,11 +1318,19 @@ if (typeof window !== "undefined") (function () {
     sortedImages(s).forEach((im, i) => {
       const t = document.createElement("span");
       t.className = "tick";
-      const yt = imgYearTag(im);
+      let lab = (im.instr_key && im.instr_key !== "other") ? im.instr_key : shortFac(im.facility);
+      // data-release products (survey "Gaia DR4"): the chip names the release instead
+      // of a bare year; the epoch span stays in the tooltip
+      const rel = im.survey && /\bDR\d+$/.test(im.survey) && im.survey.startsWith(lab + " ");
+      if (rel) lab = im.survey;
+      const yt = rel ? null : imgYearTag(im);
       t.innerHTML = '<span class="wl">' + fmtWl(im.wavelength_um) + "</span> "
-        + esc((im.instr_key && im.instr_key !== "other") ? im.instr_key : shortFac(im.facility))
+        + esc(lab)
         + (yt ? ' <span class="yr' + (yt.obs ? "" : " pub") + '">' + (yt.obs ? esc(yt.y) : "(" + esc(yt.y) + ")") + "</span>" : "");
-      t.title = yt ? (yt.obs ? (/^\d{4}-\d{4}$/.test(String(im.epoch))
+      t.title = !yt && im.epoch ? (/^\d{4}-\d{4}$/.test(String(im.epoch))
+                                  ? "observations span " + im.epoch + " (combined data)"
+                                  : "observation epoch " + im.epoch)
+              : yt ? (yt.obs ? (/^\d{4}-\d{4}$/.test(String(im.epoch))
                                   ? "observations span " + im.epoch + " (combined data)"
                                   : "observation epoch " + im.epoch)
                              : "published " + yt.y + " (observation epoch not recorded)") : "";

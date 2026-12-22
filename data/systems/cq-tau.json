@@ -698,6 +698,30 @@
    "note": "Same innermost-region processing in the adjacent continuum (94 best frames, 343 s H-alpha / 47 s continuum). The candidate is recovered at 27.3 +/- 1.5 mas, PA 75.2 +/- 1.0 deg, with contrast (4.0 +/- 1.0)e-2; peak pixel SNR 19.5 (aperture SNR 22.2). Position agrees with the H-alpha detection, confirming the source is not a line-only artifact. Candidate stellar companion, not a planet; requires follow-up confirmation."
   },
   {
+   "image_id": "cq-tau_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/cq-tau/cq-tau_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://www.cosmos.esa.int/web/gaia/dr4-quick-look-images-and-supplementary-data-for-373-diffuse-light-candidates/",
+   "note": "Gaia DR4 source_id 3416747570320423552 (match 0.57\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
+   },
+   "epoch": "2014-2020"
+  },
+  {
    "image_id": "cq-tau_muse-ha-li26",
    "file": "images/cq-tau/cq-tau_muse-ha-li26.png",
    "type": "disk_scattered",

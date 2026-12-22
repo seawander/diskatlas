@@ -35,8 +35,32 @@
    },
    "file": "images/s-cra/s-cra_destinys_hband_pi.png",
    "epoch": "2021-09-08"
+  },
+  {
+   "image_id": "s-cra_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/s-cra/s-cra_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://www.cosmos.esa.int/web/gaia/dr4-quick-look-images-and-supplementary-data-for-373-diffuse-light-candidates/",
+   "note": "Gaia source is S CrA B (the secondary, 1.4\" from the atlas position of the primary); Gaia DR4 source_id 6731210258265107584 (match 1.44\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
+   },
+   "epoch": "2014-2020"
   }
  ],
  "notes": "Classical T Tauri binary in CrA; DESTINYS SPHERE H-band resolves circumprimary disk with tentative rings/spirals, truncated circumsecondary disk and connecting streamer (Zhang et al. 2023); absent from atlas",
- "last_updated": "2026-07-16"
+ "last_updated": "2026-12-11"
 }

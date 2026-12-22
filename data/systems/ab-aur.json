@@ -1104,6 +1104,30 @@
    "note": "Reprocessed Keck/NIRC2 narrow-band Pa-beta image (1.29 um, 50 ADI frames, 16.7 min) of the Biddle et al. 2024 data. No >=5-sigma point source is detected; only a ~2-2.5-sigma extended signal remains near the expected AB Aur b position [E,N] ~ [-0.04\",-0.60\"]. This panel documents the disputed status of AB Aur b: a re-detection in SCExAO/CHARIS Pa-beta but not in ground-layer-AO NIRC2 Pa-beta."
   },
   {
+   "image_id": "ab-aur_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/ab-aur/ab-aur_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://www.cosmos.esa.int/web/gaia/dr4-quick-look-images-and-supplementary-data-for-373-diffuse-light-candidates/",
+   "note": "Gaia DR4 source_id 156917493449670656 (match 0.34\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
+   },
+   "epoch": "2014-2020"
+  },
+  {
    "type": "disk_mm",
    "facility": "ALMA",
    "instrument": "Band 6",

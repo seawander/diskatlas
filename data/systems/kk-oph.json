@@ -69,8 +69,32 @@
    },
    "epoch": "2016-05-15",
    "note": "KK Oph 1.3 mm ALMA continuum (project 2015.1.01600.S); epoch from ALMA archive obscore t_min (paper lists only project IDs)."
+  },
+  {
+   "image_id": "kk-oph_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/kk-oph/kk-oph_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://www.cosmos.esa.int/web/gaia/dr4-quick-look-images-and-supplementary-data-for-373-diffuse-light-candidates/",
+   "note": "Gaia DR4 source_id 4108644094240294528 (match 0.35\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
+   },
+   "epoch": "2014-2020"
   }
  ],
  "notes": "SPHERE/IRDIS H-band polarimetric image (program 0111.C-0369, PI Vioque). A very inclined disk with a P.A. of 70 deg is visible; a bright companion is detected 1.6 arcsec SW of the star from the intensity image (Garufi et al. 2026). No SIMBAD parallax; dist_pc from the paper's 0.5-arcsec scale bar (83 au).",
- "last_updated": "2026-09-12"
+ "last_updated": "2026-12-11"
 }

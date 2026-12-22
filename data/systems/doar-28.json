@@ -66,8 +66,32 @@
    "file": "images/doar-28/doar-28_hiciao2014.png",
    "epoch": "2012-2014",
    "content": "continuum"
+  },
+  {
+   "image_id": "doar-28_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/doar-28/doar-28_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://www.cosmos.esa.int/web/gaia/dr4-quick-look-images-and-supplementary-data-for-373-diffuse-light-candidates/",
+   "note": "Gaia DR4 source_id 6050951072812273664 (match 0.59\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
+   },
+   "epoch": "2014-2020"
   }
  ],
  "notes": "SPHERE/IRDIS H-band polarimetric image, from program 0103.C-0470 (PI Benisty). Reveals the same inclined disk previously reported in scattered light by Rich et al. (2015) with HiCIAO, but the SPHERE image shows no obvious evidence of extended emission exterior to it (Garufi et al. 2026).",
- "last_updated": "2026-07-07"
+ "last_updated": "2026-12-11"
 }

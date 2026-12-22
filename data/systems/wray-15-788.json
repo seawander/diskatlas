@@ -64,8 +64,32 @@
    "file": "images/wray-15-788/wray-15-788_sphere2019_ks.png",
    "epoch": "2018",
    "content": "continuum"
+  },
+  {
+   "image_id": "wray-15-788_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/wray-15-788/wray-15-788_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://www.cosmos.esa.int/web/gaia/dr4-quick-look-images-and-supplementary-data-for-373-diffuse-light-candidates/",
+   "note": "Gaia DR4 source_id 5240643988513310592 (match 0.51\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
+   },
+   "epoch": "2014-2020"
   }
  ],
  "notes": "First-published SPHERE/IRDIS scattered-light image (VLT/SPHERE, RDI+PCA total intensity and polarized light). A bright outer ring (Ring A, ~370 mas / 56 au) with hints of an inner ring (Ring B, ~170 mas) is detected only over a limited position-angle range (60-240 deg), consistent with shadowing by a misaligned inner disk. Wray 15-788 is part of a wide binary with the A2V star HD 98363 (~50 arcsec / ~6900 au) (Bohn et al. 2019).",
- "last_updated": "2026-07-08"
+ "last_updated": "2026-12-11"
 }

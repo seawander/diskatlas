@@ -393,8 +393,32 @@
     "bibcode": "2026arXiv261002619C"
    },
    "note": "8''-wide square continuum cutout (286-294 GHz; SMA 302 GHz LO beam ~1.0'' FWHM). The image shows ONE centrally peaked, round, slightly extended source with a small central contour depression, peak ~174 mJy beam^-1 on the 0-196 mJy beam^-1 colour scale, visibility-fit F_294 GHz = 234.8 +/- 14.3 mJy (Table 5), i.e. R_95% = 0.59'' (~80 au at 136 pc; Table 1, quoted from Dasgupta et al. 2025), only marginally resolved at 1''. BINARY CAVEAT: YLW 8 (= SR 21 = Elias 2-30) is a G1 binary with a 6.4'' separation (Table 1, col. 8, from Ciezza et al. 2019); Sec. 3.4.3 states the SMA observations did NOT detect the companions of YLW 8 (nor of DoAr 16 or IRS 51), so this single peak traces the primary disk only and the 6.4'' companion position falls inside the 8'' field without a counterpart. YLW 8 is the only source in the survey with alpha_200-300 > 3, attributed to its large inner cavity (Yang et al. 2023). The 286-298 GHz data come from the SMA 270 GHz tracks 270GHz-2a (2022-05-23, EXT) and 270GHz-1 (2023-08-29, COM); YLW 8 was a self-calibration target but the paper does not assign tracks to individual targets."
+  },
+  {
+   "image_id": "sr-21_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/sr-21/sr-21_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://www.cosmos.esa.int/web/gaia/dr4-quick-look-images-and-supplementary-data-for-373-diffuse-light-candidates/",
+   "note": "Gaia DR4 source_id 6049152267490979072 (match 0.38\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
+   },
+   "epoch": "2014-2020"
   }
  ],
  "notes": "AUTO-CREATED from staging - fill metadata & coords",
- "last_updated": "2026-10-06"
+ "last_updated": "2026-12-11"
 }

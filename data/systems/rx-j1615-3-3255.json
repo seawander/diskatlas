@@ -235,6 +235,30 @@
    "note": "Extended 11.3 um disk emission detected (clear intensity drop co-located with the mm continuum outer radius); no point-source companion detected. Final-residual panel of the MIRI F1140C coronagraphic residual gallery (inner-disk model subtracted); JWST/MIRI Program GO 3254. The cross-shaped feature traces the MIRI four-quadrant phase-mask transition and is instrumental, not astrophysical."
   },
   {
+   "image_id": "rx-j1615-3-3255_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/rx-j1615-3-3255/rx-j1615-3-3255_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://www.cosmos.esa.int/web/gaia/dr4-quick-look-images-and-supplementary-data-for-373-diffuse-light-candidates/",
+   "note": "Gaia DR4 source_id 6035606597786562048 (match 0.42\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
+   },
+   "epoch": "2014-2020"
+  },
+  {
    "image_id": "rx-j1615-3-3255_muse-ha-li26",
    "file": "images/rx-j1615-3-3255/rx-j1615-3-3255_muse-ha-li26.png",
    "type": "disk_scattered",

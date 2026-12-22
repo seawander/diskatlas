@@ -1513,6 +1513,21 @@ Final atlas after the catch-up: **988 systems / 4796 image records / 876 papers*
 detection maps (2022-01-23, 2022-09-15, 2024-11-15, 2024-12-18, 2025-10-03) were added alongside the SPHERE K1
 panel, +5 records. Atlas: 988 systems / 4801 image records / 876 papers.
 
+## 2026-12-11 — Gaia DR4 diffuse-light quick-look images
+
+Cross-matched the 373 visually inspected Gaia DR4 diffuse-emission sources
+(github.com/SiminTong/gaia_dr4_diffuse_light, `data/sources.csv`) against all 988 systems by
+position: 76 matches within 1.5" (offsets scale with parallax = proper motion between the J2000
+SIMBAD position and the Gaia epoch); the next-nearest pairs are >14" (different stars: eps Cha 7
+vs HD 104237, Orion neighbours of 183-405/321-602) and were not used. One record per system,
+`<id>_gaia_dr4`: type disk_scattered, facility Gaia / instrument DR4 (instr_key "Gaia", AAS key
+"Gaia" added to facility_map), 0.64 um G band. Crops = the matplotlib axes
+panel (labels + colourbar trimmed), resampled to 480x480 because the original axes are stretched
+(~360 vs ~335 px/arcsec); field +-1.1", dashed circles at 0.5"/1.0". S CrA's Gaia source is the
+secondary (S CrA B), noted on the record. All 76 crops viewed on contact sheets; morphologies match
+known targets (HD 34700 / RX J1604 rings, HD 32297 / HD 111520 edge-on). Script:
+`backend-data/gaia_dr4_ingest.py` (re-runnable; merge_staging updates in place).
+Atlas: 988 systems / 4877 image records, 0 errors / 0 warnings.
 ## 2026-12-15 — Weekly digest (2026-12-04 → 12-15: 13 hits, 3 ingested / 10 excluded)
 
 `fresh_papers.py --days 11` over 456 astro-ph.EP/SR submissions. **2612.17295** (Stadler et al.,

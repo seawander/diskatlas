@@ -37,7 +37,7 @@ FAC_TABLE = {
     "ATCA": ["ATCA"], "CSO": ["CSO"], "JCMT": ["JCMT"],
     "HST": ["HST"], "JWST": ["JWST"],
     "Herschel": ["Herschel"], "Spitzer": ["Spitzer"], "WISE": ["WISE"],
-    "TESS": ["TESS"],
+    "TESS": ["TESS"], "Gaia": ["Gaia"],
     "Gemini-GPI": ["Gemini:South"], "Gemini-NICI": ["Gemini:South"],
     "Gemini-South": ["Gemini:South"], "Gemini-NIRI": ["Gemini:Gillett"],
     "Subaru": ["Subaru"], "Subaru Telescope": ["Subaru"],
@@ -91,6 +91,7 @@ INSTR_RULES = [  # (substring-of-lowercased(facility+instrument), canonical fami
     ("wfcam", "WFCAM"),
     ("lyot", "Lyot"), ("mirlin", "MIRLIN"), ("mirac", "MIRAC"),
     ("irac", "IRAC"),  # must stay below "mirac" (substring)
+    ("gaia", "Gaia"),  # Gaia DR4 diffuse-light quick-look images
     ("adonis", "ADONIS"),  # ESO 3.6m AO; camera suffixes (SHARP II+) fold in
     ("nsfcam", "NSFCAM"),  # IRTF camera; CoCo coronagraph prefix folds in
 ]

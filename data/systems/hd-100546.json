@@ -1239,6 +1239,30 @@
    "note": "CH3OH 12(1,11)-12(0,12) E (Eu = 202 K) moment-0 map; marginal detection in HD 100546 (peak S/N 3.3 in the Keplerian-corrected spectrum, integrated flux 17 +/- 7 mJy beam^-1 km/s within r = 110 au). The line is too faint to stand out in the raw moment-0 map and is confirmed only with rotation-corrected extraction. Pink contours 3, 4, 5 sigma; white ellipse = beam."
   },
   {
+   "image_id": "hd-100546_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/hd-100546/hd-100546_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://www.cosmos.esa.int/web/gaia/dr4-quick-look-images-and-supplementary-data-for-373-diffuse-light-candidates/",
+   "note": "Gaia DR4 source_id 5233604915060520576 (match 0.74\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
+   },
+   "epoch": "2014-2020"
+  },
+  {
    "image_id": "hd-100546_muse-ha-li26",
    "file": "images/hd-100546/hd-100546_muse-ha-li26.png",
    "type": "disk_scattered",
