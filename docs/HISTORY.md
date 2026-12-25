@@ -1635,3 +1635,12 @@ NIRSpec jet/outflow maps of SMM3).
 **Fix:** the 2026-12-16 ingest had created `pds-99`, duplicating the existing `v721-cra` (same star, sep 0.0″);
 the MUSE Hα record was moved to `v721-cra`, "PDS 99" added as alias, and the duplicate system removed.
 Atlas: 993 systems / 4907 image records / 888 papers.
+
+## 2026-12-25 — HD 206893 c GRAVITY detections (Hinkley+2023 Fig. 2)
+
+Planet c was listed in `planets[]` (Hinkley et al. 2023) but that paper had no
+image record. Added the three Fig. 2 GRAVITY K-band periodogram power-map
+panels for the three observation dates: 2021-08-27 (non-detection during the
+search), 2021-09-28 (clear detection) and 2021-10-16 (confirmation detection).
+Also audited all systems whose `planets[]` cite a paper with no image record
+(30 papers) and dispatched checks for sky-image panels.

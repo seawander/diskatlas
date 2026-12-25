@@ -329,10 +329,76 @@
     "arxiv": "2010.10546",
     "bibcode": "2021AJ....161....5W"
    }
+  },
+  {
+   "image_id": "hd-206893_gravity2021-08-27",
+   "type": "planet",
+   "facility": "VLTI-GRAVITY",
+   "instrument": "GRAVITY",
+   "wavelength_um": 2.2,
+   "wavelength_label": "K-band GRAVITY periodogram power map; planet c non-detection (search epoch) (27 August 2021)",
+   "technique": "interferometry",
+   "survey": null,
+   "credit": "Hinkley et al. 2023, Fig. 2 (27 August 2021 panel, crop)",
+   "paper": {
+    "first_author": "Hinkley",
+    "year": 2023,
+    "title": "Direct discovery of the inner exoplanet in the HD 206893 system. Evidence for deuterium burning in a planetary-mass companion",
+    "journal": "A&A 671, L5",
+    "arxiv": "2208.04867",
+    "bibcode": "2023A&A...671L...5H"
+   },
+   "file": "images/hd-206893/hd-206893_gravity2021-08-27.png",
+   "epoch": "2021-08-27",
+   "content": "continuum"
+  },
+  {
+   "image_id": "hd-206893_gravity2021-09-28",
+   "type": "planet",
+   "facility": "VLTI-GRAVITY",
+   "instrument": "GRAVITY",
+   "wavelength_um": 2.2,
+   "wavelength_label": "K-band GRAVITY periodogram power map; planet c clear detection (28 September 2021)",
+   "technique": "interferometry",
+   "survey": null,
+   "credit": "Hinkley et al. 2023, Fig. 2 (28 September 2021 panel, crop)",
+   "paper": {
+    "first_author": "Hinkley",
+    "year": 2023,
+    "title": "Direct discovery of the inner exoplanet in the HD 206893 system. Evidence for deuterium burning in a planetary-mass companion",
+    "journal": "A&A 671, L5",
+    "arxiv": "2208.04867",
+    "bibcode": "2023A&A...671L...5H"
+   },
+   "file": "images/hd-206893/hd-206893_gravity2021-09-28.png",
+   "epoch": "2021-09-28",
+   "content": "continuum"
+  },
+  {
+   "image_id": "hd-206893_gravity2021-10-16",
+   "type": "planet",
+   "facility": "VLTI-GRAVITY",
+   "instrument": "GRAVITY",
+   "wavelength_um": 2.2,
+   "wavelength_label": "K-band GRAVITY periodogram power map; planet c confirmation detection (16 October 2021)",
+   "technique": "interferometry",
+   "survey": null,
+   "credit": "Hinkley et al. 2023, Fig. 2 (16 October 2021 panel, crop)",
+   "paper": {
+    "first_author": "Hinkley",
+    "year": 2023,
+    "title": "Direct discovery of the inner exoplanet in the HD 206893 system. Evidence for deuterium burning in a planetary-mass companion",
+    "journal": "A&A 671, L5",
+    "arxiv": "2208.04867",
+    "bibcode": "2023A&A...671L...5H"
+   },
+   "file": "images/hd-206893/hd-206893_gravity2021-10-16.png",
+   "epoch": "2021-10-16",
+   "content": "continuum"
   }
  ],
  "notes": null,
- "last_updated": "2026-09-15",
+ "last_updated": "2026-12-25",
  "plx_mas": 24.5275,
  "mags": {
   "B": 7.11,
