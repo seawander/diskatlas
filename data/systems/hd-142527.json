@@ -1140,10 +1140,32 @@
    },
    "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: HD 142527. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label).",
    "survey": "MUSE-Li"
+  },
+  {
+   "image_id": "hd-142527_naco-sam-lp-2012",
+   "type": "planet",
+   "facility": "VLT-NACO",
+   "instrument": "NACO/SAM",
+   "wavelength_um": 3.8,
+   "wavelength_label": "L' band 3.8 um (NACO SAM chi^2 detection map; companion B)",
+   "technique": "interferometry",
+   "survey": null,
+   "credit": "Biller et al. 2012, Fig. 1 middle panel (crop)",
+   "paper": {
+    "first_author": "Biller",
+    "year": 2012,
+    "title": "A Likely Close-in Low-mass Stellar Companion to the Transitional Disk Star HD 142527",
+    "journal": "ApJL 753, L38",
+    "arxiv": "1206.2654",
+    "bibcode": "2012ApJ...753L..38B"
+   },
+   "file": "images/hd-142527/hd-142527_naco-sam-lp-2012.png",
+   "epoch": "2012-03-10",
+   "content": "continuum"
   }
  ],
  "notes": "Extreme azimuthal dust asymmetry in the outer disk (Casassus+2013); an M-dwarf companion orbits inside the cavity (Biller+2012).",
- "last_updated": "2026-12-16",
+ "last_updated": "2026-12-25",
  "plx_mas": 6.2791,
  "mags": {
   "B": 9.04,

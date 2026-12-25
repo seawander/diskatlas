@@ -886,10 +886,79 @@
     "bibcode": "2026arXiv261224344Y"
    },
    "note": "ALMA 12CO J=2-1 integrated intensity (moment-0) map of HD 169142 from the combined archival Band 6 data (0.15 arcsec circular beam, bottom-left dot); bottom panel labelled 'CO J = 2-1'. Shows smooth extended disc emission without the sharp dust rings of the continuum panel. Note the line is 12CO(2-1) at 230.538 GHz (not J=3-2). The paper's pressure-broadened line-wing detection comes from azimuthally stacked spectra of this cube, not from the moment-0 map. Axes are sky offsets in arcsec; the colourbar sits outside the image panel and was trimmed (panel-only crop)."
+  },
+  {
+   "image_id": "hd-169142_gratton19-j-qphi",
+   "type": "disk_scattered",
+   "facility": "VLT-SPHERE",
+   "instrument": "IRDIS (PDI)",
+   "wavelength_um": 1.25,
+   "wavelength_label": "J band 1.25 um (Qphi pol. intensity left; pseudo-ADI derivative right); blobs A-D labeled, candidate b = blob D",
+   "technique": "PDI",
+   "survey": null,
+   "content": "continuum",
+   "file": "images/hd-169142/hd-169142_gratton19-j-qphi.png",
+   "credit": "Gratton et al. 2019, Fig. 1 (crop)",
+   "epoch": "2015-05-02",
+   "note": "Left: J-band Qphi polarimetric image obtained with SPHERE/IRDIS (Pohl et al. 2017 data, JD 2457145); right: pseudo-ADI image obtained by differentiating the Qphi image (Ligi et al. 2017). White cross = star; cyan circle = coronagraphic mask size. Blobs A-D labeled; the proposed planet 'b' is blob D in the cavity between Rings 1 and 2 (~0.33 arcsec from star).",
+   "paper": {
+    "first_author": "Gratton",
+    "year": 2019,
+    "title": "Blobs, spiral arms, and a possible planet around HD 169142",
+    "journal": "A&A 623, A140",
+    "arxiv": "1901.06555",
+    "bibcode": "2019A&A...623A.140G"
+   }
+  },
+  {
+   "image_id": "hd-169142_gratton19-ifs-coincidence",
+   "type": "disk_scattered",
+   "facility": "VLT-SPHERE",
+   "instrument": "IFS (YJH ASDI-PCA)",
+   "wavelength_um": 1.2,
+   "wavelength_label": "IFS YJH 0.95-1.65 um (wavelength-collapsed ADI-PCA coincidence map, 2015-2018; blobs A-D labeled, candidate b = blob D)",
+   "technique": "ADI",
+   "survey": null,
+   "content": "continuum",
+   "file": "images/hd-169142/hd-169142_gratton19-ifs-coincidence.png",
+   "credit": "Gratton et al. 2019, Fig. 4 (crop)",
+   "epoch": "2015-2018",
+   "note": "Coincidence image (same as lower panel of Fig. 3) combining six SPHERE/IFS epochs (JD 2457180-2458288, 2015-2018) rotated for Keplerian motion assuming 1.7 Msun; wavelength-collapsed ASDI-PCA S/N maps. Ring edges from Fedele et al. 2017 overplotted (Ring 1 green, Ring 2 magenta); blobs A-D labeled. Candidate b is blob D.",
+   "paper": {
+    "first_author": "Gratton",
+    "year": 2019,
+    "title": "Blobs, spiral arms, and a possible planet around HD 169142",
+    "journal": "A&A 623, A140",
+    "arxiv": "1901.06555",
+    "bibcode": "2019A&A...623A.140G"
+   }
+  },
+  {
+   "image_id": "hd-169142_gratton19-blobd-k2-yjh",
+   "type": "planet",
+   "facility": "VLT-SPHERE",
+   "instrument": "IRDIS K2 + IFS YJH",
+   "wavelength_um": 2.25,
+   "wavelength_label": "K2 2.25 um (red) + IFS YJH 0.95-1.65 um (blue) two-color zoom; candidate b (blob D) at K2 position (green circle)",
+   "technique": "ADI",
+   "survey": null,
+   "content": "continuum",
+   "file": "images/hd-169142/hd-169142_gratton19-blobd-k2-yjh.png",
+   "credit": "Gratton et al. 2019, Fig. 5 (crop)",
+   "epoch": "2018-06-18",
+   "note": "Two-color zoom around blob D (candidate b): red = IRDIS K2 observation of JD 2458288.19 (2018-06-18); blue = weighted sum of all IFS YJH images rotated for Keplerian motion to the same epoch (star mass 1.7 Msun). Region within 0.28 arcsec masked in the K2 image; green circle centered on the K2 blob position (sep 332 mas, PA 34.9 deg). The K2 emission is more point-source-like and offset from the shorter-wavelength photocenter, suggesting a possible planetary photosphere at K2.",
+   "paper": {
+    "first_author": "Gratton",
+    "year": 2019,
+    "title": "Blobs, spiral arms, and a possible planet around HD 169142",
+    "journal": "A&A 623, A140",
+    "arxiv": "1901.06555",
+    "bibcode": "2019A&A...623A.140G"
+   }
   }
  ],
  "notes": null,
- "last_updated": "2026-12-21",
+ "last_updated": "2026-12-25",
  "plx_mas": 8.7053,
  "mags": {
   "B": 8.42,

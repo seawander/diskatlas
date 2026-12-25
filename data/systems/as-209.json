@@ -434,10 +434,79 @@
    },
    "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: AS 209. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label).",
    "survey": "MUSE-Li"
+  },
+  {
+   "image_id": "as-209_bae22-13co48",
+   "type": "planet",
+   "facility": "ALMA",
+   "instrument": "Band 6",
+   "wavelength_um": 1360.2,
+   "wavelength_label": "13CO J=2-1 channel map at 4.8 km/s; compact CPD candidate point source at ~1.4\" (PA 161 deg, ~200 au)",
+   "technique": "interferometry",
+   "survey": "MAPS",
+   "content": "line",
+   "file": "images/as-209/as-209_bae22-13co48.png",
+   "credit": "Bae et al. 2022, Fig. 2 (middle panel, crop)",
+   "epoch": "2018",
+   "note": "Selected 13CO J=2-1 channel map at 4.8 km/s from MAPS (ALMA program 2018.1.01055.L; synthesized beam in lower-left corner). Dashed ellipses show the projected circular orbit for an object with a 206 au semi-major axis; red arrow/circle marks the compact point source (CPD candidate) at projected separation 1.4\" and PA 161 deg, coincident with the 12CO disk gap. The source is also seen at 4.7 and 4.9 km/s (Fig. 2) with peak intensities 5.75-5.85 mJy/beam (~6.0 sigma).",
+   "paper": {
+    "first_author": "Bae",
+    "year": 2022,
+    "title": "Molecules with ALMA at Planet-forming Scales (MAPS): A Circumplanetary Disk Candidate in Molecular-line Emission in the AS 209 Disk",
+    "journal": "ApJL 934, L20",
+    "arxiv": "2207.05923",
+    "bibcode": "2022ApJ...934L..20B"
+   }
+  },
+  {
+   "image_id": "as-209_bae22-c18o48",
+   "type": "disk_mm",
+   "facility": "ALMA",
+   "instrument": "Band 6",
+   "wavelength_um": 1365.4,
+   "wavelength_label": "C18O J=2-1 channel map at 4.8 km/s with 13CO contours; no C18O emission at CPD candidate position (non-detection)",
+   "technique": "interferometry",
+   "survey": "MAPS",
+   "content": "line",
+   "file": "images/as-209/as-209_bae22-c18o48.png",
+   "credit": "Bae et al. 2022, Fig. 4 (left, crop)",
+   "epoch": "2018",
+   "note": "C18O J=2-1 channel map at 4.8 km/s (velocity where the 13CO point source is brightest); white contours are 13CO J=2-1 at 5 sigma and 10 sigma. No C18O emission at >3 sigma at the CPD candidate location. Yellow/white ellipses in the lower-left corner are the synthesized beams for C18O and 13CO. MAPS program 2018.1.01055.L.",
+   "paper": {
+    "first_author": "Bae",
+    "year": 2022,
+    "title": "Molecules with ALMA at Planet-forming Scales (MAPS): A Circumplanetary Disk Candidate in Molecular-line Emission in the AS 209 Disk",
+    "journal": "ApJL 934, L20",
+    "arxiv": "2207.05923",
+    "bibcode": "2022ApJ...934L..20B"
+   }
+  },
+  {
+   "image_id": "as-209_bae22-cont",
+   "type": "disk_mm",
+   "facility": "ALMA",
+   "instrument": "Band 6",
+   "wavelength_um": 1250,
+   "wavelength_label": "1.25 mm continuum at 240 GHz (MAPS+DSHARP combined, 13CO contours); no continuum emission at CPD candidate position (non-detection)",
+   "technique": "interferometry",
+   "survey": "MAPS+DSHARP",
+   "content": "continuum",
+   "file": "images/as-209/as-209_bae22-cont.png",
+   "credit": "Bae et al. 2022, Fig. 4 (right, crop)",
+   "epoch": "2014-2018",
+   "note": "Combined MAPS+DSHARP 240 GHz (1.25 mm) continuum image (DSHARP program 2016.1.00484.L; MAPS program 2018.1.01055.L); white contours are the 13CO J=2-1 map at 4.8 km/s. No continuum source at the CPD candidate location (3 sigma upper limit 26.4 uJy/beam, rms ~8.8 uJy/beam); no JvM correction applied (beam 106x94 mas at PA -69.2 deg). Yellow/white ellipses in lower-left corner are the synthesized beams.",
+   "paper": {
+    "first_author": "Bae",
+    "year": 2022,
+    "title": "Molecules with ALMA at Planet-forming Scales (MAPS): A Circumplanetary Disk Candidate in Molecular-line Emission in the AS 209 Disk",
+    "journal": "ApJL 934, L20",
+    "arxiv": "2207.05923",
+    "bibcode": "2022ApJ...934L..20B"
+   }
   }
  ],
  "notes": null,
- "last_updated": "2026-12-16",
+ "last_updated": "2026-12-25",
  "plx_mas": 8.2477,
  "mags": {
   "B": 12.62,

@@ -136,10 +136,32 @@
     "bibcode": "2010ApJ...719..497L"
    },
    "epoch": "2009-04-06"
+  },
+  {
+   "image_id": "1rxs-j1609_niri-jhk-2008",
+   "type": "planet",
+   "facility": "Gemini-NIRI",
+   "instrument": "NIRI+ALTAIR",
+   "wavelength_um": 1.65,
+   "wavelength_label": "J/H/Ks color composite (NIRI+ALTAIR); candidate companion b upper left (discovery)",
+   "technique": "other",
+   "survey": null,
+   "credit": "Lafreniere et al. 2008, Fig. 1 inset (crop)",
+   "paper": {
+    "first_author": "Lafreniere",
+    "year": 2008,
+    "title": "Direct Imaging and Spectroscopy of a Planetary-Mass Candidate Companion to a Young Solar Analog",
+    "journal": "ApJL 689, L153",
+    "arxiv": "0809.1424",
+    "bibcode": "2008ApJ...689L.153L"
+   },
+   "file": "images/1rxs-j1609/1rxs-j1609_niri-jhk-2008.png",
+   "epoch": "2008",
+   "content": "continuum"
   }
  ],
- "notes": "Discovery paper (Lafreniere+2008, 0809.1424) cited on the planet entry; its figure set has no clean planet image - 2010 confirmation image shown instead.",
- "last_updated": "2026-07-07",
+ "notes": "Discovery paper (Lafreniere+2008, 0809.1424) Fig. 1 J/H/Ks composite shows the candidate companion b (included); 2010 confirmation images also present.",
+ "last_updated": "2026-12-25",
  "plx_mas": 7.2444,
  "mags": {
   "B": 14.21,

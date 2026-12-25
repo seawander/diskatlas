@@ -11170,14 +11170,12 @@
   "reason": "abstract screen: no resolved in-scope imaging [MIDI visibility modeling]"
  },
  "1511.04072": {
-  "date": "2026-07-12",
-  "title": "First light of the VLT planet finder SPHERE II. The physical properties and the architecture of the young systems PZ Tel",
-  "status": "triaged-pass",
-  "reason": "ladder triage passed title+abstract+conclusion; figure-harvest queued/in progress",
+  "date": "2026-12-25",
+  "title": "First light of the VLT planet finder SPHERE. II. The physical properties and the architecture of the young systems PZ Tel and HD 1160 revisited",
+  "status": "ingested",
+  "reason": "planet-paper audit: sky-image panel(s) ingested",
   "targets": [
-   "PZ Tel B",
-   "HD 1160 B",
-   "HD 1160 C"
+   "HD 1160"
   ]
  },
  "1508.07004": {
@@ -11826,10 +11824,10 @@
   ]
  },
  "1608.08642": {
-  "date": "2026-07-12",
-  "title": "RESOLVING THE PLANET-HOSTING INNER REGIONS OF THE LkCa 15 DISK",
-  "status": "triaged-pass",
-  "reason": "ladder triage passed title+abstract+conclusion; figure-harvest queued/in progress",
+  "date": "2026-12-25",
+  "title": "Resolving the planet-hosting inner regions of the LkCa 15 disk",
+  "status": "ingested",
+  "reason": "planet-paper audit: sky-image panel(s) ingested",
   "targets": [
    "LkCa 15"
   ]
@@ -29296,12 +29294,12 @@
   "reason": "abstract screen: no resolved in-scope imaging [nondetection upper limits]"
  },
  "1708.08122": {
-  "date": "2026-07-12",
+  "date": "2026-12-25",
   "title": "An ALMA Dynamical Mass Estimate of the Proposed Planetary-mass Companion FW Tau C",
-  "status": "triaged-pass",
-  "reason": "ladder triage passed title+abstract+conclusion; figure-harvest queued/in progress",
+  "status": "ingested",
+  "reason": "planet-paper audit: sky-image panel(s) ingested",
   "targets": [
-   "FW Tau C"
+   "FW Tau"
   ]
  },
  "1708.02384": {
@@ -30822,10 +30820,10 @@
   ]
  },
  "1905.04322": {
-  "date": "2026-07-12",
+  "date": "2026-12-25",
   "title": "No Clear, Direct Evidence for Multiple Protoplanets Orbiting LkCa 15: LkCa 15 bcd are Likely Inner Disk Signals",
-  "status": "triaged-pass",
-  "reason": "ladder triage passed title+abstract+conclusion; figure-harvest queued/in progress",
+  "status": "ingested",
+  "reason": "planet-paper audit: sky-image panel(s) ingested",
   "targets": [
    "LkCa 15"
   ]
@@ -38854,13 +38852,12 @@
   ]
  },
  "2308.16223": {
-  "date": "2026-07-12",
+  "date": "2026-12-25",
   "title": "UV-optical Emission of AB Aur b Is Consistent with Scattered Stellar Light",
-  "status": "triaged-pass",
-  "reason": "ladder triage passed title+abstract+conclusion; figure-harvest queued/in progress",
+  "status": "ingested",
+  "reason": "planet-paper audit: sky-image panel(s) ingested",
   "targets": [
-   "AB Aur",
-   "AB Aur b"
+   "AB Aur"
   ]
  },
  "2306.15408": {
@@ -49982,12 +49979,12 @@
   ]
  },
  "1206.2654": {
-  "date": "2026-07-12",
-  "title": "A LIKELY CLOSE-IN LOW-MASS STELLAR COMPANION TO THE TRANSITIONAL DISK STAR HD 142527",
-  "status": "triaged-pass",
-  "reason": "ladder triage passed title+abstract+conclusion; figure-harvest queued/in progress",
+  "date": "2026-12-25",
+  "title": "A Likely Close-in Low-mass Stellar Companion to the Transitional Disk Star HD 142527",
+  "status": "ingested",
+  "reason": "planet-paper audit: sky-image panel(s) ingested",
   "targets": [
-   "HD 142527 B"
+   "HD 142527"
   ]
  },
  "1201.1001": {
@@ -58831,10 +58828,10 @@
   ]
  },
  "2107.07850": {
-  "date": "2026-07-12",
+  "date": "2026-12-25",
   "title": "Investigating point sources in MWC 758 with SPHERE",
-  "status": "triaged-pass",
-  "reason": "ladder triage passed title+abstract+conclusion; figure-harvest queued/in progress",
+  "status": "ingested",
+  "reason": "planet-paper audit: sky-image panel(s) ingested",
   "targets": [
    "MWC 758"
   ]
@@ -59132,13 +59129,12 @@
   ]
  },
  "2112.02168": {
-  "date": "2026-07-12",
+  "date": "2026-12-25",
   "title": "The Scorpion Planet Survey: Wide-orbit Giant Planets Around Young A-type Stars",
-  "status": "triaged-pass",
-  "reason": "ladder triage passed title+abstract+conclusion; figure-harvest queued/in progress",
+  "status": "excluded",
+  "reason": "planet-paper audit: no sky-image panel (plots/tables/photometry only)",
   "targets": [
-   "HIP 75056Ab",
-   "3 substellar companions in Sco-Cen"
+   "HD 131399"
   ]
  },
  "2109.06233": {
@@ -61447,6 +61443,150 @@
   "reason": "ingested Fig. 2 (3 GRAVITY periodogram panels, 2021-08-27/09-28/10-16) for planet c",
   "targets": [
    "HD 206893"
+  ]
+ },
+ "1901.06555": {
+  "date": "2026-12-25",
+  "title": "Blobs, spiral arms, and a possible planet around HD 169142",
+  "status": "ingested",
+  "reason": "planet-paper audit: sky-image panel(s) ingested",
+  "targets": [
+   "HD 169142"
+  ]
+ },
+ "2207.05923": {
+  "date": "2026-12-25",
+  "title": "Molecules with ALMA at Planet-forming Scales (MAPS): A Circumplanetary Disk Candidate in Molecular-line Emission in the AS 209 Disk",
+  "status": "ingested",
+  "reason": "planet-paper audit: sky-image panel(s) ingested",
+  "targets": [
+   "AS 209"
+  ]
+ },
+ "2007.07831": {
+  "date": "2026-12-25",
+  "title": "CS Cha B: A disc-obscured M-type star mimicking a polarised planetary companion",
+  "status": "ingested",
+  "reason": "planet-paper audit: sky-image panel(s) ingested",
+  "targets": [
+   "CS Cha"
+  ]
+ },
+ "2012ApJ...753L..38B": {
+  "date": "2026-12-25",
+  "title": "A Likely Close-in Low-mass Stellar Companion to the Transitional Disk Star HD 142527",
+  "status": "ingested",
+  "reason": "planet-paper audit: sky-image panel(s) ingested",
+  "targets": [
+   "HD 142527"
+  ]
+ },
+ "0809.1424": {
+  "date": "2026-12-25",
+  "title": "Direct Imaging and Spectroscopy of a Planetary-Mass Candidate Companion to a Young Solar Analog",
+  "status": "ingested",
+  "reason": "planet-paper audit: sky-image panel(s) ingested",
+  "targets": [
+   "1RXS J1609"
+  ]
+ },
+ "2011AJ....141..119K": {
+  "date": "2026-12-25",
+  "title": "The Widest-separation Substellar Companion Candidate to a Binary T Tauri Star",
+  "status": "ingested",
+  "reason": "planet-paper audit: sky-image panel(s) ingested",
+  "targets": [
+   "SR 12"
+  ]
+ },
+ "2502.14736": {
+  "date": "2026-12-25",
+  "title": "H-alpha Variability of AB Aur b with the Hubble Space Telescope: Probing the Nature of a Protoplanet Candidate",
+  "status": "ingested",
+  "reason": "planet-paper audit: sky-image panel(s) ingested",
+  "targets": [
+   "AB Aur"
+  ]
+ },
+ "2509.09504": {
+  "date": "2026-12-25",
+  "title": "YSES 2b is a background star: Differential astrometric M-dwarf measurements in time",
+  "status": "ingested",
+  "reason": "planet-paper audit: sky-image panel(s) ingested",
+  "targets": [
+   "YSES 2"
+  ]
+ },
+ "1206.1510": {
+  "date": "2026-12-25",
+  "title": "The PTF Orion Project: A Possible Planet Transiting a T-Tauri Star",
+  "status": "ingested",
+  "reason": "planet-paper audit: sky-image panel(s) ingested",
+  "targets": [
+   "CVSO 30"
+  ]
+ },
+ "1712.08727": {
+  "date": "2026-12-25",
+  "title": "Evidence that the Planetary Candidate CVSO30c is a Background Star from Optical, Seeing-limited Data",
+  "status": "ingested",
+  "reason": "planet-paper audit: sky-image panel(s) ingested",
+  "targets": [
+   "CVSO 30"
+  ]
+ },
+ "2006A&A...458..461K": {
+  "date": "2026-12-25",
+  "title": "Binary stars in the Orion Nebula Cluster",
+  "status": "ingested",
+  "reason": "planet-paper audit: sky-image panel(s) ingested",
+  "targets": [
+   "V2149 Ori"
+  ]
+ },
+ "2109.10671": {
+  "date": "2026-12-25",
+  "title": "The mass of Beta Pictoris c from Beta Pictoris b orbital motion",
+  "status": "excluded",
+  "reason": "planet-paper audit: no sky-image panel (plots/tables/photometry only)",
+  "targets": [
+   "beta Pic"
+  ]
+ },
+ "2006.13248": {
+  "date": "2026-12-25",
+  "title": "A planet within the debris disk around the pre-main-sequence star AU Microscopii",
+  "status": "excluded",
+  "reason": "planet-paper audit: no sky-image panel (plots/tables/photometry only)",
+  "targets": [
+   "AU Mic"
+  ]
+ },
+ "2020AJ....160..268T": {
+  "date": "2026-12-25",
+  "title": "Statistics of Wide Pre-main-sequence Binaries in the Orion OB1 Association",
+  "status": "excluded",
+  "reason": "planet-paper audit: no sky-image panel (plots/tables/photometry only)",
+  "targets": [
+   "KISO A-0904-60"
+  ]
+ },
+ "1999MNRAS.309L..19H": {
+  "date": "2026-12-25",
+  "title": "The domain of gamma Doradus variables in the Hertzsprung-Russell diagram",
+  "status": "excluded",
+  "reason": "planet-paper audit: no sky-image panel (plots/tables/photometry only)",
+  "targets": [
+   "HIP 39017"
+  ]
+ },
+ "1105.4161": {
+  "date": "2026-12-25",
+  "title": "A Volume-limited Photometric Survey of 114 gamma Doradus Candidates",
+  "status": "excluded",
+  "reason": "planet-paper audit: no sky-image panel (plots/tables/photometry only)",
+  "targets": [
+   "HIP 39017"
   ]
  }
 }

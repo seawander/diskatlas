@@ -84,8 +84,97 @@
     "bibcode": "2021A&A...648A..73B"
    },
    "epoch": "2020-12-08"
+  },
+  {
+   "image_id": "yses-2_kenworthy2025-gravity-e0",
+   "type": "planet",
+   "facility": "VLTI-GRAVITY",
+   "instrument": "GRAVITY",
+   "wavelength_um": 2.2,
+   "wavelength_label": "K band 2.2 um (GRAVITY chi2 astrometric detection map; 2022-03-20 epoch)",
+   "technique": "interferometry",
+   "survey": null,
+   "credit": "Kenworthy et al. 2025, Fig. C.1 (2022-03-20 panel, crop)",
+   "paper": {
+    "first_author": "Kenworthy",
+    "year": 2025,
+    "title": "YSES 2b is a background star: Differential astrometric M-dwarf measurements in time",
+    "journal": "A&A 701, A104",
+    "arxiv": "2509.09504",
+    "bibcode": "2025A&A...701A.104K"
+   },
+   "file": "images/yses-2/yses-2_kenworthy2025-gravity-e0.png",
+   "epoch": "2022-03-20",
+   "content": "continuum"
+  },
+  {
+   "image_id": "yses-2_kenworthy2025-gravity-e1",
+   "type": "planet",
+   "facility": "VLTI-GRAVITY",
+   "instrument": "GRAVITY",
+   "wavelength_um": 2.2,
+   "wavelength_label": "K band 2.2 um (GRAVITY chi2 astrometric detection map; 2022-03-21 epoch)",
+   "technique": "interferometry",
+   "survey": null,
+   "credit": "Kenworthy et al. 2025, Fig. C.1 (2022-03-21 panel, crop)",
+   "paper": {
+    "first_author": "Kenworthy",
+    "year": 2025,
+    "title": "YSES 2b is a background star: Differential astrometric M-dwarf measurements in time",
+    "journal": "A&A 701, A104",
+    "arxiv": "2509.09504",
+    "bibcode": "2025A&A...701A.104K"
+   },
+   "file": "images/yses-2/yses-2_kenworthy2025-gravity-e1.png",
+   "epoch": "2022-03-21",
+   "content": "continuum"
+  },
+  {
+   "image_id": "yses-2_kenworthy2025-gravity-e2",
+   "type": "planet",
+   "facility": "VLTI-GRAVITY",
+   "instrument": "GRAVITY",
+   "wavelength_um": 2.2,
+   "wavelength_label": "K band 2.2 um (GRAVITY chi2 astrometric detection map; 2023-05-10 epoch)",
+   "technique": "interferometry",
+   "survey": null,
+   "credit": "Kenworthy et al. 2025, Fig. C.1 (2023-05-10 panel, crop)",
+   "paper": {
+    "first_author": "Kenworthy",
+    "year": 2025,
+    "title": "YSES 2b is a background star: Differential astrometric M-dwarf measurements in time",
+    "journal": "A&A 701, A104",
+    "arxiv": "2509.09504",
+    "bibcode": "2025A&A...701A.104K"
+   },
+   "file": "images/yses-2/yses-2_kenworthy2025-gravity-e2.png",
+   "epoch": "2023-05-10",
+   "content": "continuum"
+  },
+  {
+   "image_id": "yses-2_kenworthy2025-gravity-e3",
+   "type": "planet",
+   "facility": "VLTI-GRAVITY",
+   "instrument": "GRAVITY",
+   "wavelength_um": 2.2,
+   "wavelength_label": "K band 2.2 um (GRAVITY chi2 astrometric detection map; 2023-06-02 epoch)",
+   "technique": "interferometry",
+   "survey": null,
+   "credit": "Kenworthy et al. 2025, Fig. C.1 (2023-06-02 panel, crop)",
+   "note": "Table C.1 observing log lists UT date 2023-06-03; the figure panel is labeled 2023-06-02.",
+   "paper": {
+    "first_author": "Kenworthy",
+    "year": 2025,
+    "title": "YSES 2b is a background star: Differential astrometric M-dwarf measurements in time",
+    "journal": "A&A 701, A104",
+    "arxiv": "2509.09504",
+    "bibcode": "2025A&A...701A.104K"
+   },
+   "file": "images/yses-2/yses-2_kenworthy2025-gravity-e3.png",
+   "epoch": "2023-06-03",
+   "content": "continuum"
   }
  ],
  "notes": "Coords decoded from 2MASS id (Bohn+2021). YSES 2b was shown to be a BACKGROUND STAR by differential astrometry (Kenworthy et al. 2025, arXiv 2509.09504); planet status refuted. Discovery image kept for the historical record.",
- "last_updated": "2026-09-15"
+ "last_updated": "2026-12-25"
 }

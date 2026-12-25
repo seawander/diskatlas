@@ -117,8 +117,123 @@
    },
    "epoch": "2010-09-25",
    "content": "continuum"
+  },
+  {
+   "image_id": "cvso-30_vaneyken2012-nirc2",
+   "type": "planet",
+   "facility": "Keck",
+   "instrument": "NIRC2",
+   "wavelength_um": 1.6,
+   "wavelength_label": "H band 1.6 um (Keck/NIRC2 AO full field; faint 1.8\" source SE = CVSO 30 c candidate; transiting b not imaged)",
+   "technique": "AO direct imaging",
+   "survey": null,
+   "credit": "van Eyken et al. 2012, Fig. 4 (left full-field panel, crop)",
+   "note": "Keck II/NIRC2 H-band adaptive-optics image (4.9\"x4.9\" field) showing the faint 1.8\" SE source later characterized as CVSO 30 c (Schmidt et al. 2016). The transiting candidate CVSO 30 b has no spatially resolved image; observation date not stated in the paper.",
+   "paper": {
+    "first_author": "van Eyken",
+    "year": 2012,
+    "title": "The PTF Orion Project: A Possible Planet Transiting a T-Tauri Star",
+    "journal": "ApJ 755, 42",
+    "arxiv": "1206.1510",
+    "bibcode": "2012ApJ...755...42V"
+   },
+   "file": "images/cvso-30/cvso-30_vaneyken2012-nirc2.png",
+   "epoch": null,
+   "content": "continuum"
+  },
+  {
+   "image_id": "cvso-30_lee2018-g-resid",
+   "type": "planet",
+   "facility": "WIYN",
+   "instrument": "ODI",
+   "wavelength_um": 0.475,
+   "wavelength_label": "g-band 0.475 um (PSF-subtracted residual; CVSO 30 c optical detection)",
+   "technique": "PSF subtraction (GALFIT)",
+   "survey": null,
+   "credit": "Lee & Chiang 2018, Fig. 1 (g-band residual panel, crop)",
+   "note": "WIYN 3.5m/ODI seeing-limited stacked images (nights of 2017-02-03/04); host PSF subtracted with GALFIT; CVSO 30 c detected at 1.83\" separation.",
+   "paper": {
+    "first_author": "Lee",
+    "year": 2018,
+    "title": "Evidence that the Planetary Candidate CVSO30c is a Background Star from Optical, Seeing-limited Data",
+    "journal": "ApJL 852, L24",
+    "arxiv": "1712.08727",
+    "bibcode": "2018ApJ...852L..24L"
+   },
+   "file": "images/cvso-30/cvso-30_lee2018-g-resid.png",
+   "epoch": "2017-02-03",
+   "content": "continuum"
+  },
+  {
+   "image_id": "cvso-30_lee2018-r-resid",
+   "type": "planet",
+   "facility": "WIYN",
+   "instrument": "ODI",
+   "wavelength_um": 0.622,
+   "wavelength_label": "r-band 0.622 um (PSF-subtracted residual; CVSO 30 c optical detection, red marker)",
+   "technique": "PSF subtraction (GALFIT)",
+   "survey": null,
+   "credit": "Lee & Chiang 2018, Fig. 1 (r-band residual panel, crop)",
+   "note": "WIYN 3.5m/ODI seeing-limited stacked images (nights of 2017-02-03/04); host PSF subtracted with GALFIT; CVSO 30 c detected at 1.83\" separation (red marker).",
+   "paper": {
+    "first_author": "Lee",
+    "year": 2018,
+    "title": "Evidence that the Planetary Candidate CVSO30c is a Background Star from Optical, Seeing-limited Data",
+    "journal": "ApJL 852, L24",
+    "arxiv": "1712.08727",
+    "bibcode": "2018ApJ...852L..24L"
+   },
+   "file": "images/cvso-30/cvso-30_lee2018-r-resid.png",
+   "epoch": "2017-02-03",
+   "content": "continuum"
+  },
+  {
+   "image_id": "cvso-30_lee2018-g-stack",
+   "type": "planet",
+   "facility": "WIYN",
+   "instrument": "ODI",
+   "wavelength_um": 0.475,
+   "wavelength_label": "g-band 0.475 um (stacked image; CVSO 30 c visible as faint blob beside host star)",
+   "technique": "other",
+   "survey": null,
+   "credit": "Lee & Chiang 2018, Fig. 1 (g-band stacked panel, crop)",
+   "note": "WIYN 3.5m/ODI seeing-limited stacked image (nights of 2017-02-03/04); CVSO 30 c appears as a faint blob right next to the host star (before PSF subtraction).",
+   "paper": {
+    "first_author": "Lee",
+    "year": 2018,
+    "title": "Evidence that the Planetary Candidate CVSO30c is a Background Star from Optical, Seeing-limited Data",
+    "journal": "ApJL 852, L24",
+    "arxiv": "1712.08727",
+    "bibcode": "2018ApJ...852L..24L"
+   },
+   "file": "images/cvso-30/cvso-30_lee2018-g-stack.png",
+   "epoch": "2017-02-03",
+   "content": "continuum"
+  },
+  {
+   "image_id": "cvso-30_lee2018-r-stack",
+   "type": "planet",
+   "facility": "WIYN",
+   "instrument": "ODI",
+   "wavelength_um": 0.622,
+   "wavelength_label": "r-band 0.622 um (stacked image; CVSO 30 c visible as faint blob beside host star)",
+   "technique": "other",
+   "survey": null,
+   "credit": "Lee & Chiang 2018, Fig. 1 (r-band stacked panel, crop)",
+   "note": "WIYN 3.5m/ODI seeing-limited stacked image (nights of 2017-02-03/04); CVSO 30 c appears as a faint blob right next to the host star (before PSF subtraction).",
+   "paper": {
+    "first_author": "Lee",
+    "year": 2018,
+    "title": "Evidence that the Planetary Candidate CVSO30c is a Background Star from Optical, Seeing-limited Data",
+    "journal": "ApJL 852, L24",
+    "arxiv": "1712.08727",
+    "bibcode": "2018ApJ...852L..24L"
+   },
+   "file": "images/cvso-30/cvso-30_lee2018-r-stack.png",
+   "epoch": "2017-02-03",
+   "content": "continuum"
   }
  ],
  "notes": "Both reported companions are now considered dubious/refuted: c is most likely a background star (Lee & Chiang 2017), and b's transit signal is likely stellar starspot activity rather than a planet (Koen 2020, MNRAS 494, 4349; Koen 2021, A&A 647, L1 -- no arXiv preprints available for these two).",
- "last_updated": "2026-07-09"
+ "last_updated": "2026-12-25"
 }

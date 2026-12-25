@@ -494,8 +494,74 @@
    "file": "images/hd-1160/hd-1160_isaac-ks-201110.png",
    "epoch": "2011-10",
    "content": "continuum"
+  },
+  {
+   "image_id": "hd-1160_sphere-irdis-k1-2014",
+   "type": "planet",
+   "facility": "VLT-SPHERE",
+   "instrument": "IRDIS",
+   "wavelength_um": 2.11,
+   "wavelength_label": "K1 2.11 um (IRDIS ADI; companions B & C, 2014-08-13)",
+   "technique": "ADI",
+   "survey": null,
+   "credit": "Maire et al. 2016, Fig. 1 right (K1 panel, crop)",
+   "paper": {
+    "first_author": "Maire",
+    "year": 2016,
+    "title": "First light of the VLT planet finder SPHERE. II. The physical properties and the architecture of the young systems PZ Telescopii and HD 1160 revisited",
+    "journal": "A&A 587, A56",
+    "arxiv": "1511.04072",
+    "bibcode": "2016A&A...587A..56M"
+   },
+   "file": "images/hd-1160/hd-1160_sphere-irdis-k1-2014.png",
+   "epoch": "2014-08-13",
+   "content": "continuum"
+  },
+  {
+   "image_id": "hd-1160_sphere-irdis-k2-2014",
+   "type": "planet",
+   "facility": "VLT-SPHERE",
+   "instrument": "IRDIS",
+   "wavelength_um": 2.25,
+   "wavelength_label": "K2 2.25 um (IRDIS ADI; companions B & C, 2014-08-13)",
+   "technique": "ADI",
+   "survey": null,
+   "credit": "Maire et al. 2016, Fig. 1 right (K2 panel, crop)",
+   "paper": {
+    "first_author": "Maire",
+    "year": 2016,
+    "title": "First light of the VLT planet finder SPHERE. II. The physical properties and the architecture of the young systems PZ Telescopii and HD 1160 revisited",
+    "journal": "A&A 587, A56",
+    "arxiv": "1511.04072",
+    "bibcode": "2016A&A...587A..56M"
+   },
+   "file": "images/hd-1160/hd-1160_sphere-irdis-k2-2014.png",
+   "epoch": "2014-08-13",
+   "content": "continuum"
+  },
+  {
+   "image_id": "hd-1160_sphere-ifs-yjh-2014",
+   "type": "planet",
+   "facility": "VLT-SPHERE",
+   "instrument": "IFS",
+   "wavelength_um": 1.3,
+   "wavelength_label": "YJH 0.95-1.65 um (IFS median-collapsed; companion B, 2014-08-13)",
+   "technique": "other",
+   "survey": null,
+   "credit": "Maire et al. 2016, Fig. 2 right (IFS YJH panel, crop)",
+   "paper": {
+    "first_author": "Maire",
+    "year": 2016,
+    "title": "First light of the VLT planet finder SPHERE. II. The physical properties and the architecture of the young systems PZ Telescopii and HD 1160 revisited",
+    "journal": "A&A 587, A56",
+    "arxiv": "1511.04072",
+    "bibcode": "2016A&A...587A..56M"
+   },
+   "file": "images/hd-1160/hd-1160_sphere-ifs-yjh-2014.png",
+   "epoch": "2014-08-13",
+   "content": "continuum"
   }
  ],
  "notes": "HD 1160 B's classification is disputed, brown dwarf vs. low-mass star near the stellar boundary (Nielsen+2012; Maire+2016); HD 1160 C is a confirmed M3.5 stellar wide companion.",
- "last_updated": "2026-07-09"
+ "last_updated": "2026-12-25"
 }

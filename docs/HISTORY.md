@@ -1644,3 +1644,29 @@ panels for the three observation dates: 2021-08-27 (non-detection during the
 search), 2021-09-28 (clear detection) and 2021-10-16 (confirmation detection).
 Also audited all systems whose `planets[]` cite a paper with no image record
 (30 papers) and dispatched checks for sky-image panels.
+
+### 2026-12-25 — companion-image audit for planet-cited papers
+
+Audited all `planets[]` entries whose cited paper had no image record in that
+system (30 papers). Added 54 records from 14 systems for papers that carry a
+sky-image panel of the companion:
+
+- HD 169142: Gratton+2019 (J Qphi, IFS YJH coincidence map, K2+YJH blob D zoom)
+- LkCa 15: Thalmann+2016 (J Qphi), Currie+2019 (CHARIS/NIRC2 non-detections)
+- AS 209: Bae+2022 (13CO/C18O channel maps, 1.25 mm continuum)
+- FW Tau: Wu & Sheehan 2017 (1.3 mm continuum, 12CO moment 0/1)
+- CS Cha: Haffert+2020 (MUSE white-light detection)
+- HD 142527: Biller+2012 (NACO/SAM L' detection map)
+- 1RXS J1609: Lafreniere+2008 (J/H/Ks discovery composite)
+- SR 12: Kuzuhara+2011 (CIAO K image)
+- HD 1160: Maire+2016 (SPHERE IRDIS K1/K2 + IFS YJH)
+- AB Aur: Zhou+2023 (HST F336W/F410M/F645N), Bowler+2025 (Halpha epochs E0-E5 + coadd)
+- MWC 758: Boccaletti+2021 (SPHERE IRDIS K1K2/H2H3 + IFS Y/J/H, 2 epochs)
+- YSES 2: Kenworthy+2025 (GRAVITY chi2 maps, 4 epochs)
+- CVSO 30: van Eyken+2012 (NIRC2 H), Lee+2018 (WIYN g/r stack + residual)
+- V2149 Ori: Koehler+2006 (ADONIS/SHARP II Ks)
+
+No sky-image panel (plots/photometry/astrometry only, nothing added): Wagner+2022
+(HD 131399), Lacour+2021 (beta Pic), Plavchan+2020 (AU Mic), Tokovinin+2020
+(KISO A-0904-60), Handler+1999 and Henry+2011 (HIP 39017). Ledger updated.
+validate 0/0.

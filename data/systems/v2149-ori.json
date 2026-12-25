@@ -56,10 +56,33 @@
    },
    "epoch": "2020-02-16",
    "content": "continuum"
+  },
+  {
+   "image_id": "v2149-ori_koehler2006-jw0260",
+   "type": "planet",
+   "facility": "ESO 3.6m",
+   "instrument": "ADONIS + SHARP II",
+   "wavelength_um": 2.154,
+   "wavelength_label": "Ks 2.15 um (ADONIS/SHARP II AO contour image; V2149 Ori = JW0260 companion B resolved at 0.33\")",
+   "technique": "AO direct imaging",
+   "survey": null,
+   "credit": "Koehler et al. 2006, Fig. 3 (JW0260 panel, crop)",
+   "note": "V2149 Ori = JW0260 (2MASS coordinates match); contour panel of the 0.33\" binary detected on 2001-12-11 with ESO 3.6m/ADONIS+SHARP II in Ks (2.154 um).",
+   "paper": {
+    "first_author": "Koehler",
+    "year": 2006,
+    "title": "Binary stars in the Orion Nebula Cluster",
+    "journal": "A&A 458, 461",
+    "arxiv": null,
+    "bibcode": "2006A&A...458..461K"
+   },
+   "file": "images/v2149-ori/v2149-ori_koehler2006-jw0260.png",
+   "epoch": "2001-12-11",
+   "content": "continuum"
   }
  ],
  "notes": "G0+F7 known double in the Orion star-forming region; the held SPHERE/IRDIS H-band total-intensity image recovers the stellar companion at a separation measurably larger than the 0.33 arcsec found in December 2001 by Koehler et al. (2006), while no disk is detected in polarized light (Valegard et al. 2024).",
- "last_updated": "2026-07-11",
+ "last_updated": "2026-12-25",
  "mags": {
   "U": 13.26,
   "B": 12.141,

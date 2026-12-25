@@ -103,8 +103,30 @@
    },
    "epoch": "2004-03-07",
    "content": "continuum"
+  },
+  {
+   "image_id": "sr-12_ciao-k-2008",
+   "type": "planet",
+   "facility": "Subaru-CIAO",
+   "instrument": "CIAO",
+   "wavelength_um": 2.2,
+   "wavelength_label": "K band 2.2 um (CIAO coronagraphy); companion c at ~8.7 arcsec with zoom inset",
+   "technique": "coronagraphy",
+   "survey": null,
+   "credit": "Kuzuhara et al. 2011, Fig. 1 (crop)",
+   "paper": {
+    "first_author": "Kuzuhara",
+    "year": 2011,
+    "title": "The Widest-separation Substellar Companion Candidate to a Binary T Tauri Star",
+    "journal": "AJ 141, 119",
+    "arxiv": null,
+    "bibcode": "2011AJ....141..119K"
+   },
+   "file": "images/sr-12/sr-12_ciao-k-2008.png",
+   "epoch": "2008-05-28",
+   "content": "continuum"
   }
  ],
  "notes": "SR 12 AB is a weak-line T Tauri binary (separation 0.21 arcsec / ~24 au) in the rho Ophiuchi star-forming region. Its wide (980 au) planetary-mass companion SR 12 c was imaged by Kuzuhara et al. 2011; ALMA Band 7 (0.88 mm) imaging by Wu et al. 2022 detected an unresolved (<5 au) circumplanetary dust disk around SR 12 c, the first submillimeter detection of a CPD around a wide planetary-mass companion, with dust mass comparable to the PDS 70 c CPD.",
- "last_updated": "2026-07-06"
+ "last_updated": "2026-12-25"
 }
